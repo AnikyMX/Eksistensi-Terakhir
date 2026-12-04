@@ -82,7 +82,16 @@ export class CameraRig {
     const facing = new Vector3();
     const tmp = new Vector3();
     for (const obj of objects) {
-      obj.updateWorldMatrix(true, true);
+      // updateMatrixWorld (bukan updateWorldMatrix) agar SkinnedMesh ikut menyegarkan bindMatrixInverse.
+      // Kotak batas SkinnedMesh disimpan sekali; bila dihitung sebelum frame pertama (model baru dimuat
+      // dan baru dipasang ke induknya) hasilnya salah tempat. Hitung ulang dari pose kini.
+      obj.updateWorldMatrix(true, false);
+      obj.updateMatrixWorld(true);
+      obj.traverse((o) => {
+        if (!o.isSkinnedMesh) return;
+        o.skeleton.update();
+        o.computeBoundingBox();
+      });
       box.union(new Box3().setFromObject(obj));
       facing.add(obj.getWorldDirection(tmp));
     }

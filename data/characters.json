@@ -57,7 +57,16 @@
         3,
         4,
         5
-      ]
+      ],
+      "age": {
+        "years": 22,
+        "approx": true,
+        "desc": "mahasiswa semester akhir",
+        "by": "keputusan penulis (sesi 4), tidak tertulis langsung di teks Ep 1; petunjuk teks: dialog 'semester akhir'",
+        "src": [
+          20
+        ]
+      }
     },
     {
       "id": "ruhmi",
@@ -115,7 +124,16 @@
       "src": [
         3,
         5
-      ]
+      ],
+      "age": {
+        "years": 22,
+        "approx": true,
+        "desc": "mahasiswa semester akhir",
+        "by": "keputusan penulis (sesi 4), tidak tertulis langsung di teks Ep 1; petunjuk teks: dialog 'semester akhir'",
+        "src": [
+          20
+        ]
+      }
     },
     {
       "id": "jayanur",
@@ -187,7 +205,16 @@
       ],
       "src": [
         6
-      ]
+      ],
+      "age": {
+        "years": 22,
+        "approx": true,
+        "desc": "mahasiswa semester akhir",
+        "by": "keputusan penulis (sesi 4), tidak tertulis langsung di teks Ep 1; petunjuk teks: dialog 'semester akhir'",
+        "src": [
+          20
+        ]
+      }
     },
     {
       "id": "via",
@@ -234,7 +261,16 @@
       ],
       "src": [
         9
-      ]
+      ],
+      "age": {
+        "years": 22,
+        "approx": true,
+        "desc": "mahasiswa semester akhir",
+        "by": "keputusan penulis (sesi 4), tidak tertulis langsung di teks Ep 1; petunjuk teks: dialog 'semester akhir'",
+        "src": [
+          20
+        ]
+      }
     },
     {
       "id": "syahid",
@@ -302,7 +338,16 @@
       "src": [
         15,
         16
-      ]
+      ],
+      "age": {
+        "years": 22,
+        "approx": true,
+        "desc": "mahasiswa semester akhir",
+        "by": "keputusan penulis (sesi 4), tidak tertulis langsung di teks Ep 1; petunjuk teks: dialog 'semester akhir'",
+        "src": [
+          20
+        ]
+      }
     },
     {
       "id": "bang_udin",

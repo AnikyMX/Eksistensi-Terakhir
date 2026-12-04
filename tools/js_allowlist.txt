@@ -32,3 +32,5 @@ reduce                # Array.prototype.reduce
 env                   # import.meta.env — node_modules/vite/types/importMeta.d.ts
 BASE_URL              # import.meta.env.BASE_URL — node_modules/vite/types/importMeta.d.ts (baris 15)
 VRMC_vrm              # nama ekstensi glTF, dipakai loader di @pixiv/three-vrm/lib/three-vrm.module.js
+# Sesi 4 (penyempurnaan model) — diverifikasi di Chromium headless.
+createImageData       # CanvasRenderingContext2D.prototype.createImageData (ImageData.data = Uint8ClampedArray)

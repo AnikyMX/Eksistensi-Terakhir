@@ -109,7 +109,12 @@ export async function buildSlingBag(cfg, sk, item, outerF) {
   const curve = new CatmullRomCurve3(path);
   const off = a.offset * H;
   const e = H * 0.003;
-  const pts = curve.getSpacedPoints(a.samples).map((p, i, arr) => (i === 0 || i === arr.length - 1 ? p : pushOut(outerF, p, off, e)));
+  let pts = curve.getSpacedPoints(a.samples).map((p, i, arr) => (i === 0 || i === arr.length - 1 ? p : pushOut(outerF, p, off, e)));
+  // Relaksasi: haluskan lintasan (rata-rata tetangga) lalu dorong lagi ke luar permukaan,
+  // supaya tali tidak bergerigi di lekuk bahu/leher/dada.
+  for (let it = 0; it < a.relax; it++) {
+    pts = pts.map((p, i, arr) => (i === 0 || i === arr.length - 1 ? p : pushOut(outerF, p.clone().lerp(arr[i - 1].clone().add(arr[i + 1]).multiplyScalar(0.5), 0.6), off, e)));
+  }
   // pita: lebar menyinggung permukaan, tebal searah normal
   const pos = [];
   const index = [];

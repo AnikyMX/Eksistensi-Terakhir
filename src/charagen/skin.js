@@ -1,7 +1,8 @@
 import { BufferAttribute } from 'three';
 
-// Bobot skin dari primitif: w_i = exp(-(d_i - d_min) / tau), dikumpulkan per tulang,
-// diambil `max` terbesar lalu dinormalisasi. Indeks tulang mengikuti urutan `boneOrder`.
+// Bobot skin dari primitif: w_i = exp(-(d_i - d_min) / tau_i), dikumpulkan per tulang,
+// diambil `max` terbesar lalu dinormalisasi. tau_i = prim.tau (bila ada) atau tau umum.
+// Indeks tulang mengikuti urutan `boneOrder`.
 export function skinWeights(geo, prims, boneOrder, { tau, maxInfluences }) {
   const pos = geo.attributes.position.array;
   const n = pos.length / 3;
@@ -19,7 +20,7 @@ export function skinWeights(geo, prims, boneOrder, { tau, maxInfluences }) {
     }
     const acc = new Map();
     for (let i = 0; i < prims.length; i++) {
-      const w = Math.exp(-(d[i] - dmin) / tau);
+      const w = Math.exp(-(d[i] - dmin) / (prims[i].tau ?? tau));
       if (w < 1e-4) continue;
       acc.set(prims[i].bone, (acc.get(prims[i].bone) ?? 0) + w);
     }
