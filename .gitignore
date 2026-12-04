@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Teks novel tidak di-commit (repo publik) — taruh lokal di novel/ untuk validasi silang
+novel/

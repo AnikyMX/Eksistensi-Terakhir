@@ -1,0 +1,89 @@
+{
+  "locations": [
+    {
+      "id": "warkop_bang_udin",
+      "name": "Warkop Bang Udin",
+      "world": "bumi",
+      "firstEpisode": 1,
+      "desc": "warung kopi tenda di pinggir jalan raya, di tengah kota",
+      "elements": [
+        { "item": "tenda warkop", "src": [16, 32] },
+        { "item": "meja plastik", "src": [22] },
+        { "item": "kursi; satu kursi di ujung meja dekat tembok", "src": [14, 16] },
+        { "item": "tembok", "src": [16] },
+        { "item": "speaker kecil yang agak sember", "src": [14] },
+        { "item": "jalan raya dengan motor lalu-lalang", "src": [14] },
+        { "item": "aspal basah di luar tenda", "src": [16] }
+      ],
+      "menu": [
+        { "item": "mie instan", "src": [2] },
+        { "item": "bakwan jagung", "src": [4] },
+        { "item": "kopi hitam", "src": [6] },
+        { "item": "es teh tawar", "src": [9] }
+      ],
+      "ambience": {
+        "sounds": [
+          { "desc": "klakson motor lalu-lalang di jalan raya", "src": [14] },
+          { "desc": "lagu pop galau dari speaker kecil yang agak sember", "src": [14] },
+          { "desc": "riuh candaan pengunjung", "src": [14] }
+        ],
+        "smells": [{ "desc": "tumisan bawang", "src": [14] }],
+        "crowd": { "desc": "rame; ada pengunjung di meja sebelah", "src": [14, 22] }
+      },
+      "sky": { "desc": "malam", "src": [6] }
+    },
+    {
+      "id": "gang_warkop",
+      "name": "Gang parkir Warkop Bang Udin",
+      "world": "bumi",
+      "firstEpisode": 1,
+      "desc": "gang sempit dekat tenda warkop, tempat motor-motor diparkir; dekat jalan raya utama di tengah kota",
+      "elements": [
+        { "item": "gang sempit", "src": [32] },
+        { "item": "motor-motor yang diparkir", "src": [32] },
+        { "item": "aspal", "src": [38, 51, 57] },
+        { "item": "lampu jalan", "src": [44] },
+        { "item": "jalan raya utama", "src": [32, 38] },
+        { "item": "tenda warkop di belakang", "src": [32, 38] }
+      ],
+      "ambience": {
+        "sounds": [
+          { "desc": "deru mesin kendaraan dari jalan raya", "src": [38] },
+          { "desc": "suara jangkrik", "src": [38] },
+          { "desc": "musik dari warkop di belakang", "src": [38] }
+        ]
+      },
+      "sky": { "desc": "langit malam yang hitam di atas kota", "src": [46, 47] }
+    },
+    {
+      "id": "hutan_purba",
+      "name": "Hutan purba raksasa",
+      "world": "tidak_diketahui",
+      "worldNote": "tokoh menduga 'bukan Bumi', belum dipastikan",
+      "firstEpisode": 1,
+      "desc": "hutan purba raksasa berkabut dingin",
+      "elements": [
+        { "item": "hamparan rumput liar berwarna kebiruan", "src": [59] },
+        { "item": "pohon setinggi gedung pencakar langit, batang hitam melintir", "src": [59] },
+        { "item": "dedaunan pucat yang berpendar tipis", "src": [59] },
+        { "item": "kabut dingin", "src": [59, 67] },
+        { "item": "semak belukar gelap", "src": [65] }
+      ],
+      "ambience": {
+        "smells": [
+          { "desc": "tanah basah", "src": [56] },
+          { "desc": "lumut", "src": [56] }
+        ],
+        "air": { "desc": "udara dingin yang tajam", "src": [56] }
+      },
+      "sky": {
+        "desc": "langit ungu kelam penuh taburan bintang asing",
+        "moons": [
+          { "desc": "bulan raksasa berwarna perak pucat", "src": [63] },
+          { "desc": "bulan raksasa berwarna merah darah dengan retakan besar seperti kaca pecah", "src": [63] }
+        ],
+        "src": [63]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1884 @@
+{
+  "id": "ep-01",
+  "number": 1,
+  "titleLine": "Episode 1: Mie Dok-Dok, Drama Tongkrongan, dan Langit yang Mendadak Error",
+  "title": "Mie Dok-Dok, Drama Tongkrongan, dan Langit yang Mendadak Error",
+  "titleCues": [
+    "🍜",
+    "⚡"
+  ],
+  "status": "confirmed",
+  "narrator": "nidzar",
+  "source": {
+    "file": "ep-01.txt",
+    "lines": 69,
+    "titleLine": 1,
+    "endLine": 69
+  },
+  "cast": [
+    "nidzar",
+    "ruhmi",
+    "jayanur",
+    "via",
+    "syahid",
+    "bang_udin"
+  ],
+  "entities": [
+    "suara_retakan",
+    "makhluk_mata_kuning"
+  ],
+  "locations": [
+    "warkop_bang_udin",
+    "gang_warkop",
+    "hutan_purba"
+  ],
+  "characterStates": [
+    {
+      "character": [
+        "syahid"
+      ],
+      "kind": "injury",
+      "desc": "buku-buku jari kanan lecet dan kemerahan",
+      "fromScene": "sc01",
+      "src": [
+        16,
+        17,
+        20
+      ]
+    },
+    {
+      "character": [
+        "nidzar"
+      ],
+      "kind": "condition",
+      "desc": "punggung sakit setelah jatuh",
+      "fromScene": "sc05",
+      "src": [
+        55
+      ]
+    },
+    {
+      "character": [
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "kind": "appearance",
+      "desc": "wajah penuh debu",
+      "fromScene": "sc05",
+      "src": [
+        60
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "sc01",
+      "title": "Rebutan Bakwan",
+      "location": "warkop_bang_udin",
+      "time": {
+        "desc": "malam Jumat",
+        "src": [
+          6
+        ]
+      },
+      "weather": {
+        "rain": "none",
+        "ground": "wet",
+        "src": [
+          16
+        ]
+      },
+      "mood": "playful",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "background": [
+        "bang_udin"
+      ],
+      "extras": [
+        "pengunjung warkop"
+      ],
+      "blocking": [
+        {
+          "character": "via",
+          "action": "duduk di sebelah Nidzar",
+          "src": 9
+        },
+        {
+          "character": "syahid",
+          "action": "duduk di kursi ujung meja, bersandar ke tembok",
+          "src": 16
+        },
+        {
+          "character": "jayanur",
+          "action": "duduk paling tegak",
+          "src": 6
+        }
+      ],
+      "props": [
+        {
+          "id": "bakwan_jagung",
+          "desc": "bakwan jagung terakhir dari piring Ruhmi",
+          "holder": "ruhmi",
+          "src": [
+            3,
+            4
+          ]
+        },
+        {
+          "id": "sendok_plastik",
+          "holder": "ruhmi",
+          "src": [
+            3
+          ]
+        },
+        {
+          "id": "ponsel_ruhmi",
+          "desc": "dipakai scroll gosip artis",
+          "holder": "ruhmi",
+          "src": [
+            4
+          ]
+        },
+        {
+          "id": "cangkir_kopi_hitam",
+          "holder": "jayanur",
+          "src": [
+            6
+          ]
+        },
+        {
+          "id": "gelas_es_teh_tawar",
+          "desc": "disodorkan Via ke Nidzar",
+          "holder": "via",
+          "src": [
+            9
+          ]
+        },
+        {
+          "id": "korek_gas",
+          "desc": "diputar-putar di jari",
+          "holder": "syahid",
+          "src": [
+            16
+          ]
+        },
+        {
+          "id": "meja_plastik",
+          "src": [
+            22
+          ]
+        }
+      ],
+      "src": {
+        "from": 2,
+        "to": 13
+      },
+      "lines": [
+        {
+          "id": "sc01-001",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Kalau ada satu hukum alam yang paling absolut di Indonesia, itu bukan hukum gravitasi Newton—melainkan fakta bahwa mie instan buatan abang warkop rasanya selalu sepuluh kali lebih enak daripada buatan sendiri di rumah. Serius deh, gue curiga Bang Udin nyampur air rebusannya pakai doa restu orang tua atau sedikit ilmu hitam ringan.",
+          "expression": "craving",
+          "emoji": [
+            "🤤",
+            "🔥"
+          ],
+          "src": 2
+        },
+        {
+          "id": "sc01-002",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Woy, Dzar! Itu bakwan terakhir punya gue, anjir! Jangan lo serobot pake gaya ninja begitu!",
+          "tag": [
+            "teriak Ruhmi sambil nampol punggung tangan gue pakai sendok plastik."
+          ],
+          "action": "teriak sambil nampol punggung tangan Nidzar pakai sendok plastik",
+          "target": "nidzar",
+          "expression": "annoyed",
+          "delivery": "shout",
+          "props": [
+            "sendok_plastik"
+          ],
+          "emoji": [
+            "😤",
+            "🥄"
+          ],
+          "src": 3
+        },
+        {
+          "id": "sc01-003",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Apaan sih, Mi?! Hukum rimba warkop tuh jelas: siapa cepat dia dapat, siapa lambat dapet remahannya doang!",
+          "tag": [
+            "balas gue sambil buru-buru ngunyah setengah bakwan jagung dengan muka tanpa dosa."
+          ],
+          "action": "membalas sambil buru-buru mengunyah setengah bakwan jagung, muka tanpa dosa",
+          "target": "ruhmi",
+          "expression": "innocent",
+          "props": [
+            "bakwan_jagung"
+          ],
+          "src": 4
+        },
+        {
+          "id": "sc01-004",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Lagian lo dari tadi sibuk nge-scroll gosip artis, nggak sadar kan kalau piring lo udah dalam zona bahaya?",
+          "target": "ruhmi",
+          "expression": "smug",
+          "emoji": [
+            "😏",
+            "✨"
+          ],
+          "src": 4
+        },
+        {
+          "id": "sc01-005",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Gue sumpahin lo keselek cabe rawit ya, Nidzar!",
+          "tag": [
+            "Ruhmi melotot, pipinya menggembung kesal, sementara rambut sepunggungnya ikut berayun garang."
+          ],
+          "action": "melotot, pipi menggembung kesal, rambut sepunggung berayun garang",
+          "target": "nidzar",
+          "expression": "glaring",
+          "delivery": "loud",
+          "src": 5
+        },
+        {
+          "id": "sc01-006",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Beneran deh, temenan sama lo tuh bikin tekanan darah gue naik tiap malem Minggu!",
+          "target": "nidzar",
+          "expression": "annoyed",
+          "src": 5
+        },
+        {
+          "id": "sc01-007",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Ini baru malem Jumat, Mi. Belum malem Minggu,",
+          "tag": [
+            "sahut Jayanur kalem tanpa sedikit pun mengalihkan pandangan dari cangkir kopi hitamnya."
+          ],
+          "action": "menyahut kalem tanpa mengalihkan pandangan dari cangkir kopi hitam",
+          "target": "ruhmi",
+          "expression": "calm",
+          "delivery": "calm",
+          "props": [
+            "cangkir_kopi_hitam"
+          ],
+          "src": 6
+        },
+        {
+          "id": "sc01-008",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Cowok berkacamata tipis itu duduk paling tegak di antara kami semua, kayak anak OSIS nyasar di tongkrongan pinggir jalan.",
+          "focus": "jayanur",
+          "actions": [
+            {
+              "character": "jayanur",
+              "action": "duduk paling tegak di antara semua"
+            }
+          ],
+          "src": 6
+        },
+        {
+          "id": "sc01-009",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Lo kebanyakan ngegas sih, sampai kalender aja lupa.",
+          "target": "ruhmi",
+          "expression": "calm",
+          "emoji": [
+            "😌",
+            "☕"
+          ],
+          "src": 6
+        },
+        {
+          "id": "sc01-010",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Tuh dengerin pak ustaz modern! Kena skakmat kan lo?",
+          "tag": [
+            "Gue langsung ketawa ngakak sampai hampir tersedak beneran."
+          ],
+          "action": "ketawa ngakak sampai hampir tersedak",
+          "target": "ruhmi",
+          "expression": "laughing",
+          "delivery": "loud",
+          "emoji": [
+            "😂",
+            "💀"
+          ],
+          "src": 7
+        },
+        {
+          "id": "sc01-011",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Heh, diem lo, Jay! Nggak usah belain si tukang palak gorengan ini!",
+          "tag": [
+            "Ruhmi merengut, tapi ujung bibirnya kelihatan sedikit berkedut nahan senyum."
+          ],
+          "action": "merengut, ujung bibir berkedut menahan senyum",
+          "target": "jayanur",
+          "expression": "pout_holding_smile",
+          "delivery": "loud",
+          "src": 8
+        },
+        {
+          "id": "sc01-012",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "Nih, minum dulu, Dzar. Muka lo udah merah gitu, beneran keselek nanti malah repot kita gotong ke puskesmas,",
+          "tag": [
+            "Di sebelah gue, Via cuma geleng-geleng kepala pelan sambil menyodorkan segelas es teh tawar ke arah gue.",
+            "ucapnya lembut dengan senyum tipis yang entah kenapa selalu bikin ributnya tongkrongan ini terasa lebih adem."
+          ],
+          "action": "geleng-geleng kepala pelan sambil menyodorkan segelas es teh tawar ke Nidzar; bicara lembut dengan senyum tipis",
+          "target": "nidzar",
+          "expression": "gentle_smile",
+          "delivery": "soft",
+          "props": [
+            "gelas_es_teh_tawar"
+          ],
+          "emoji": [
+            "🥤",
+            "😊"
+          ],
+          "src": 9
+        },
+        {
+          "id": "sc01-013",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Eh—makasih, Vi. Emang cuma lo doang yang punya hati nurani di meja ini.",
+          "tag": [
+            "Gue sempat bengong setengah detik sebelum nyengir canggung."
+          ],
+          "action": "bengong setengah detik lalu nyengir canggung",
+          "target": "via",
+          "expression": "flustered",
+          "emoji": [
+            "😳",
+            "🙏"
+          ],
+          "src": 10
+        },
+        {
+          "id": "sc01-014",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Dih, modus banget muka lo, Dzar,",
+          "tag": [
+            "celetuk Ruhmi langsung pasang ekspresi jijik dibuat-buat."
+          ],
+          "action": "nyeletuk sambil pasang ekspresi jijik dibuat-buat",
+          "target": "nidzar",
+          "expression": "mock_disgust",
+          "delivery": "quip",
+          "src": 11
+        },
+        {
+          "id": "sc01-015",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Tadi aja rebutan bakwan kayak preman pasar, giliran disodorin es teh sama Via langsung jinak kayak kucing dikasih Whiskas.",
+          "target": "nidzar",
+          "expression": "eye_roll",
+          "emoji": [
+            "🙄",
+            "🐱"
+          ],
+          "src": 11
+        },
+        {
+          "id": "sc01-016",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Sirik aja lo, jomblo karatan!",
+          "target": "ruhmi",
+          "speakerInferred": {
+            "reason": "balasan langsung atas ejekan Ruhmi di baris 11"
+          },
+          "src": 12
+        },
+        {
+          "id": "sc01-017",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Ngaca, woy! Emang lo nggak?!",
+          "target": "nidzar",
+          "speakerInferred": {
+            "reason": "balasan atas sebutan 'jomblo karatan' di baris 12 (bergantian dengan Nidzar)"
+          },
+          "src": 13
+        }
+      ]
+    },
+    {
+      "id": "sc02",
+      "title": "Syahid Meledak",
+      "location": "warkop_bang_udin",
+      "time": {
+        "desc": "malam Jumat, hampir jam sebelas malam",
+        "src": [
+          6,
+          31
+        ]
+      },
+      "weather": {
+        "rain": "none",
+        "ground": "wet",
+        "src": [
+          16,
+          31
+        ]
+      },
+      "mood": "tense",
+      "moodEnd": "relieved",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "background": [
+        "bang_udin"
+      ],
+      "extras": [
+        "pengunjung warkop"
+      ],
+      "props": [
+        {
+          "id": "korek_gas",
+          "holder": "syahid",
+          "src": [
+            16,
+            22
+          ]
+        },
+        {
+          "id": "cangkir_kopi_hitam",
+          "holder": "jayanur",
+          "src": [
+            17
+          ]
+        },
+        {
+          "id": "gelas_nidzar",
+          "holder": "nidzar",
+          "src": [
+            26
+          ]
+        },
+        {
+          "id": "tas_selempang",
+          "holder": "via",
+          "src": [
+            27
+          ]
+        },
+        {
+          "id": "tisu_basah",
+          "desc": "beberapa lembar, ditaruh di depan Syahid",
+          "holder": "via",
+          "src": [
+            27
+          ]
+        },
+        {
+          "id": "plester_luka",
+          "desc": "ditaruh di depan Syahid",
+          "holder": "via",
+          "src": [
+            27,
+            28
+          ]
+        },
+        {
+          "id": "meja_plastik",
+          "src": [
+            22
+          ]
+        }
+      ],
+      "src": {
+        "from": 14,
+        "to": 31
+      },
+      "lines": [
+        {
+          "id": "sc02-001",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Suasana Warkop Bang Udin malam ini emang rame kayak biasanya—suara klakson motor yang lalu-lalang di jalan raya, alunan lagu pop galau dari speaker kecil yang agak sember, dan bau gurih tumisan bawang yang bikin perut nggak pernah bisa kompromi. Tapi di tengah riuhnya candaan kami, ada satu kursi di ujung meja yang dari tadi terasa... terlalu dingin.",
+          "src": 14
+        },
+        {
+          "id": "sc02-002",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Syahid.",
+          "focus": "syahid",
+          "src": 15
+        },
+        {
+          "id": "sc02-003",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Dari setengah jam lalu, cowok itu cuma duduk nyender di tembok sambil muter-muter korek gas di jari-jarinya. Tatapannya kosong menembus aspal basah di luar tenda. Yang bikin gue agak risih, buku-buku jari kanannya kelihatan agak lecet dan kemerahan.",
+          "focus": "syahid",
+          "actions": [
+            {
+              "character": "syahid",
+              "action": "duduk bersandar ke tembok sambil memutar korek gas di jari; tatapan kosong ke aspal basah di luar tenda"
+            },
+            {
+              "character": "nidzar",
+              "action": "risih melihat buku jari kanan Syahid yang lecet"
+            }
+          ],
+          "src": 16
+        },
+        {
+          "id": "sc02-004",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Hid. Tangan lo kenapa lagi?",
+          "tag": [
+            "Jayanur akhirnya menaruh cangkir kopinya. Suaranya mendadak turun satu oktaf—nggak lagi bercanda."
+          ],
+          "action": "menaruh cangkir kopi; suara turun satu oktaf, tidak bercanda lagi",
+          "target": "syahid",
+          "expression": "serious",
+          "delivery": "low",
+          "src": 17
+        },
+        {
+          "id": "sc02-005",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Obrolan receh gue sama Ruhmi otomatis berhenti. Udara di meja langsung berubah berat.",
+          "actions": [
+            {
+              "character": [
+                "nidzar",
+                "ruhmi"
+              ],
+              "action": "berhenti mengobrol"
+            }
+          ],
+          "expression": "tense",
+          "emoji": [
+            "😶"
+          ],
+          "src": 18
+        },
+        {
+          "id": "sc02-006",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Bukan urusan lo, Jay. Cuma kepentok pintu.",
+          "tag": [
+            "Syahid melirik sekilas, lalu mendengus pelan."
+          ],
+          "action": "melirik sekilas lalu mendengus pelan",
+          "target": "jayanur",
+          "expression": "dismissive",
+          "delivery": "flat",
+          "src": 19
+        },
+        {
+          "id": "sc02-007",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Pintu nggak bikin buku jari lo bonyok merata begitu,",
+          "tag": [
+            "balas Jayanur datar, tapi tatapannya tajam."
+          ],
+          "action": "membalas datar dengan tatapan tajam",
+          "target": "syahid",
+          "expression": "stern",
+          "delivery": "flat",
+          "src": 20
+        },
+        {
+          "id": "sc02-008",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Lo berantem lagi sama anak tongkrongan blok sebelah? Kan udah gue bilang, kalau lo kelepasan lagi, yang ribet bukan cuma lo doang. Lo tuh udah semester akhir, Hid. Mikir dikit kek.",
+          "target": "syahid",
+          "expression": "stern",
+          "src": 20
+        },
+        {
+          "id": "sc02-009",
+          "type": "sfx",
+          "sound": "table_slam",
+          "text": "BRAK!",
+          "source": "syahid",
+          "desc": "korek gas dibanting keras ke meja plastik",
+          "emoji": [
+            "💥"
+          ],
+          "src": 21
+        },
+        {
+          "id": "sc02-010",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Korek gas di tangan Syahid dibanting keras ke atas meja plastik sampai gelas-gelas ikut bergetar. Beberapa pengunjung di meja sebelah langsung menoleh kaget.",
+          "focus": "syahid",
+          "actions": [
+            {
+              "character": "syahid",
+              "action": "membanting korek gas ke meja plastik; gelas-gelas bergetar"
+            },
+            {
+              "character": "extras",
+              "action": "beberapa pengunjung meja sebelah menoleh kaget"
+            }
+          ],
+          "src": 22
+        },
+        {
+          "id": "sc02-011",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Enak banget ya mulut lo ngomong 'mikir dikit', Jay!",
+          "tag": [
+            "suara Syahid rendah, tapi bergetar nahan amarah yang udah numpuk entah sejak kapan."
+          ],
+          "action": "bicara rendah tapi bergetar menahan amarah",
+          "target": "jayanur",
+          "expression": "angry",
+          "delivery": "low_trembling",
+          "src": 23
+        },
+        {
+          "id": "sc02-012",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Lo pikir gue nyari masalah?! Lo enak, hidup lo lurus, keluarga lo beres, nilai lo aman! Lo nggak tahu gimana rasanya ditekan terus dari segala arah sampai kepala lo rasanya mau meledak!",
+          "target": "jayanur",
+          "expression": "angry",
+          "emoji": [
+            "😠",
+            "💢"
+          ],
+          "src": 23
+        },
+        {
+          "id": "sc02-013",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Gue nggak pernah ngeremehin masalah lo, Hid—",
+          "target": "syahid",
+          "interrupted": true,
+          "speakerInferred": {
+            "reason": "menyapa 'Hid' dan langsung dipotong Syahid di baris 25 ('potong Syahid'), yang menjawab nada bicara Jay"
+          },
+          "src": 24
+        },
+        {
+          "id": "sc02-014",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Tapi nada lo barusan kayak lagi ceramahin bocah brengsek!",
+          "tag": [
+            "potong Syahid cepat. Rahangnya mengeras, napasnya memburu."
+          ],
+          "action": "memotong cepat; rahang mengeras, napas memburu",
+          "target": "jayanur",
+          "expression": "angry",
+          "delivery": "sharp",
+          "src": 25
+        },
+        {
+          "id": "sc02-015",
+          "type": "effect",
+          "effect": "eye_darken",
+          "target": "syahid",
+          "params": {
+            "duration": "sepersekian detik",
+            "desc": "sorot mata gelap, dingin, dan asing"
+          },
+          "src": 25
+        },
+        {
+          "id": "sc02-016",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Untuk sepersekian detik, sorot matanya kelihatan gelap banget—dingin dan asing, sampai bikin bulu kuduk gue refleks meremang.",
+          "focus": "syahid",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "bulu kuduk meremang"
+            }
+          ],
+          "expression": "uneasy",
+          "src": 25
+        },
+        {
+          "id": "sc02-017",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Woy, udah, udah! Santai dulu napasnya, bro. Jangan di sini lah, malu dilihatin Bang Udin,",
+          "tag": [
+            "Gue buru-buru menaruh gelas, ikut berdiri setengah badan buat nahan situasi sebelum makin panas.",
+            "kata gue sambil menepuk bahu Syahid pelan."
+          ],
+          "action": "buru-buru menaruh gelas, berdiri setengah badan, menepuk bahu Syahid pelan",
+          "target": "syahid",
+          "expression": "nervous_smile",
+          "src": 26
+        },
+        {
+          "id": "sc02-018",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Jay juga maksudnya khawatir sama lo, Hid. Cara ngomongnya aja emang kadang kaku kayak kanebo kering.",
+          "target": "syahid",
+          "expression": "nervous_smile",
+          "gesture": "tangan menenangkan",
+          "emoji": [
+            "😅",
+            "✋"
+          ],
+          "src": 26
+        },
+        {
+          "id": "sc02-019",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "Iya, Hid,",
+          "tag": [
+            "tambah Via pelan, nada suaranya menenangkan tapi tegas. Dia merogoh tas selempangnya lalu menaruh beberapa lembar tisu basah dan plester luka di depan Syahid."
+          ],
+          "action": "bicara pelan, menenangkan tapi tegas; merogoh tas selempang lalu menaruh tisu basah dan plester luka di depan Syahid",
+          "target": "syahid",
+          "expression": "concerned",
+          "delivery": "soft_firm",
+          "props": [
+            "tas_selempang",
+            "tisu_basah",
+            "plester_luka"
+          ],
+          "src": 27
+        },
+        {
+          "id": "sc02-020",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "Kalau lo lagi capek banget, cerita aja ke kita. Nggak usah dipendem sendirian terus ujung-ujungnya lo nyakitin diri sendiri begitu.",
+          "target": "syahid",
+          "expression": "pleading",
+          "emoji": [
+            "🥺",
+            "🩹"
+          ],
+          "src": 27
+        },
+        {
+          "id": "sc02-021",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Syahid terdiam cukup lama. Bahunya yang tadi tegang pelan-pelan turun. Dia menatap plester di atas meja, lalu menghela napas kasar sambil mengusap wajahnya sendiri.",
+          "focus": "syahid",
+          "actions": [
+            {
+              "character": "syahid",
+              "action": "terdiam lama; bahu turun pelan; menatap plester; menghela napas kasar; mengusap wajah"
+            }
+          ],
+          "src": 28
+        },
+        {
+          "id": "sc02-022",
+          "type": "sfx",
+          "sound": "motorbike_pass",
+          "desc": "suara motor lewat yang nyaris menenggelamkan gumaman Syahid",
+          "src": 29
+        },
+        {
+          "id": "sc02-023",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "...Sorry, Jay. Sorry semuanya,",
+          "tag": [
+            "gumamnya pelan, nyaris ketelan suara motor lewat."
+          ],
+          "action": "bergumam pelan",
+          "target": "all",
+          "expression": "remorseful",
+          "delivery": "murmur",
+          "src": 29
+        },
+        {
+          "id": "sc02-024",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Kepala gue lagi kacau banget belakangan ini.",
+          "target": "all",
+          "expression": "remorseful",
+          "delivery": "murmur",
+          "src": 29
+        },
+        {
+          "id": "sc02-025",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Gue juga minta maaf kalau omongan gue nyakitin lo. Tapi serius, Hid—lo nggak sendirian. Jangan nekat lagi.",
+          "tag": [
+            "Jayanur mengembuskan napas panjang, membenarkan letak kacamatanya."
+          ],
+          "action": "mengembuskan napas panjang, membenarkan letak kacamata",
+          "target": "syahid",
+          "expression": "sincere",
+          "src": 30
+        },
+        {
+          "id": "sc02-026",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Tuh kan, drama mulu,",
+          "tag": [
+            "celetuk Ruhmi pelan buat mencairkan suasana, meski kelihatan jelas dia lega banget."
+          ],
+          "action": "nyeletuk pelan untuk mencairkan suasana, kelihatan lega",
+          "target": "all",
+          "expression": "relieved",
+          "delivery": "quip_soft",
+          "src": 31
+        },
+        {
+          "id": "sc02-027",
+          "type": "effect",
+          "effect": "weather",
+          "params": {
+            "rain": "drizzle",
+            "intensity": "light",
+            "transition": "start"
+          },
+          "src": 31
+        },
+        {
+          "id": "sc02-028",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Udah ah, udah hampir jam sebelas malem nih. Gerimis juga mulai turun. Balik yuk, besok gue ada kelas pagi, males banget bangun kayak zombie.",
+          "target": "all",
+          "expression": "sleepy",
+          "emoji": [
+            "🌧️",
+            "🥱"
+          ],
+          "src": 31
+        }
+      ]
+    },
+    {
+      "id": "sc03",
+      "title": "Dunia Membisu",
+      "location": "gang_warkop",
+      "time": {
+        "desc": "sepuluh menit setelah sc02; jam HP 22:54",
+        "clock": "22:54",
+        "src": [
+          32,
+          40
+        ]
+      },
+      "weather": {
+        "rain": "drizzle",
+        "intensity": "light",
+        "temperature": "cold",
+        "src": [
+          32,
+          33
+        ]
+      },
+      "mood": "eerie",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "blocking": [
+        {
+          "character": [
+            "ruhmi",
+            "via"
+          ],
+          "action": "berjalan di depan",
+          "src": 34
+        },
+        {
+          "character": "syahid",
+          "action": "melangkah maju sedikit di depan kelompok",
+          "src": 46
+        }
+      ],
+      "props": [
+        {
+          "id": "jaket_denim",
+          "holder": "nidzar",
+          "src": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "ponsel_via",
+          "holder": "via",
+          "src": [
+            39
+          ]
+        },
+        {
+          "id": "ponsel_nidzar",
+          "holder": "nidzar",
+          "src": [
+            40
+          ]
+        },
+        {
+          "id": "ponsel_jayanur",
+          "holder": "jayanur",
+          "src": [
+            41
+          ]
+        },
+        {
+          "id": "motor_parkir",
+          "desc": "motor-motor mereka diparkir di gang sempit",
+          "src": [
+            32
+          ]
+        }
+      ],
+      "src": {
+        "from": 32,
+        "to": 46
+      },
+      "lines": [
+        {
+          "id": "sc03-001",
+          "type": "effect",
+          "effect": "ambience",
+          "params": {
+            "to": "quiet",
+            "desc": "jalan utama yang tadi ramai mendadak sepi"
+          },
+          "src": 32
+        },
+        {
+          "id": "sc03-002",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Sepuluh menit kemudian, kami berlima berjalan keluar dari tenda warkop menuju gang sempit tempat motor-motor kami diparkir. Jalanan utama yang tadi masih ramai entah kenapa mendadak sepi banget. Gerimis tipis mulai turun, membawa hawa dingin yang menusuk kulit.",
+          "actions": [
+            {
+              "character": "all",
+              "action": "berjalan keluar dari tenda warkop menuju gang sempit tempat motor diparkir"
+            }
+          ],
+          "src": 32
+        },
+        {
+          "id": "sc03-003",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Eh, bentar deh,",
+          "tag": [
+            "gumam gue sambil merapatkan jaket denim."
+          ],
+          "action": "bergumam sambil merapatkan jaket denim",
+          "target": "all",
+          "expression": "cold",
+          "delivery": "murmur",
+          "props": [
+            "jaket_denim"
+          ],
+          "src": 33
+        },
+        {
+          "id": "sc03-004",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Kok dingin banget ya? Kayak lagi di Puncak, padahal ini masih di tengah kota.",
+          "target": "all",
+          "expression": "cold",
+          "emoji": [
+            "🥶",
+            "💨"
+          ],
+          "src": 33
+        },
+        {
+          "id": "sc03-005",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Perasaan lo doang kali, Dzar. Makanya jaket tuh dicuci, jangan dipake tiga minggu berturut-turut sampai tipis begitu,",
+          "tag": [
+            "ledek Ruhmi yang jalan di depan bareng Via."
+          ],
+          "action": "meledek sambil berjalan di depan bersama Via",
+          "target": "nidzar",
+          "expression": "teasing",
+          "delivery": "tease",
+          "src": 34
+        },
+        {
+          "id": "sc03-006",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Heh, ini jaket hoki gue—",
+          "target": "ruhmi",
+          "interrupted": true,
+          "speakerInferred": {
+            "reason": "melanjutkan soal jaket (baris 33-34); baris 36 menyebut 'Ucapan gue terpotong'"
+          },
+          "src": 35
+        },
+        {
+          "id": "sc03-007",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Ucapan gue terpotong mendadak.",
+          "src": 36
+        },
+        {
+          "id": "sc03-008",
+          "type": "effect",
+          "effect": "audio_mute",
+          "params": {
+            "scope": "world",
+            "desc": "semua suara lenyap total dalam satu kedipan"
+          },
+          "src": 37
+        },
+        {
+          "id": "sc03-009",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Bukan karena Ruhmi ngebalas, tapi karena... semua suara tiba-tiba hilang.",
+          "emoji": [
+            "🔇"
+          ],
+          "src": 37
+        },
+        {
+          "id": "sc03-010",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Serius. Benar-benar lenyap total dalam satu kedipan mata. Nggak ada lagi deru mesin kendaraan dari jalan raya. Nggak ada suara jangkrik, nggak ada bunyi musik dari warkop di belakang kami. Bahkan suara langkah sepatu kami di atas aspal terasa meredam aneh, kayak dunia baru aja ditekan tombol mute.",
+          "src": 38
+        },
+        {
+          "id": "sc03-011",
+          "type": "effect",
+          "effect": "phone_glitch",
+          "target": "via",
+          "src": 39
+        },
+        {
+          "id": "sc03-012",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "Guys...",
+          "tag": [
+            "suara Via bergetar pelan. Dia berhenti melangkah, menatap layar ponselnya dengan mata melebar."
+          ],
+          "action": "suara bergetar pelan; berhenti melangkah, menatap layar ponsel dengan mata melebar",
+          "target": "all",
+          "expression": "anxious",
+          "delivery": "trembling",
+          "props": [
+            "ponsel_via"
+          ],
+          "src": 39
+        },
+        {
+          "id": "sc03-013",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "HP gue... kenapa jadi begini?",
+          "target": "all",
+          "expression": "anxious",
+          "emoji": [
+            "📱",
+            "😰"
+          ],
+          "src": 39
+        },
+        {
+          "id": "sc03-014",
+          "type": "effect",
+          "effect": "phone_glitch",
+          "target": "nidzar",
+          "params": {
+            "signal": "lost",
+            "clockStart": "22:54",
+            "clock": "berputar liar mundur lalu berubah jadi deretan simbol aneh merah gelap",
+            "batteryFrom": 78,
+            "batteryTo": 0,
+            "drainSeconds": 2,
+            "end": "layar mati total"
+          },
+          "src": 40
+        },
+        {
+          "id": "sc03-015",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gue refleks merogoh saku celana dan menyalakan layar HP. Seketika jantung gue kayak melompat ke tenggorokan. Sinyal hilang total. Jam digital yang tadinya menunjukkan pukul 22:54 mendadak berputar liar mundur ke belakang, lalu berubah jadi deretan simbol aneh berwarna merah gelap yang sama sekali bukan huruf manusia. Baterai gue yang tadinya 78% langsung anjlok ke 0% dalam dua detik sebelum layarnya mati total.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "merogoh saku celana dan menyalakan layar HP"
+            }
+          ],
+          "expression": "shocked",
+          "src": 40
+        },
+        {
+          "id": "sc03-016",
+          "type": "effect",
+          "effect": "phone_off",
+          "target": "jayanur",
+          "src": 41
+        },
+        {
+          "id": "sc03-017",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Punya gue juga mati,",
+          "tag": [
+            "kata Jayanur dengan nada tegang yang nggak pernah gue dengar sebelumnya. Dia mendongak, dan raut wajah tenangnya langsung pucat pasi."
+          ],
+          "action": "nada tegang; mendongak, wajah tenangnya pucat pasi",
+          "target": "all",
+          "expression": "pale_tense",
+          "delivery": "tense",
+          "props": [
+            "ponsel_jayanur"
+          ],
+          "src": 41
+        },
+        {
+          "id": "sc03-018",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "Woy... lihat ke atas. Lihat hujannya.",
+          "target": "all",
+          "expression": "scared",
+          "gesture": "menunjuk ke atas",
+          "emoji": [
+            "😨",
+            "👆"
+          ],
+          "src": 41
+        },
+        {
+          "id": "sc03-019",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gue ikut mendongak—dan rasanya otak gue langsung mengalami blue screen.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "ikut mendongak"
+            }
+          ],
+          "expression": "stunned",
+          "src": 42
+        },
+        {
+          "id": "sc03-020",
+          "type": "effect",
+          "effect": "rain_freeze",
+          "params": {
+            "desc": "rintik gerimis berhenti dan menggantung kaku di udara, berkilau samar"
+          },
+          "src": 43
+        },
+        {
+          "id": "sc03-021",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Rintik gerimis yang tadinya jatuh membasahi muka kami... berhenti.",
+          "emoji": [
+            "💧",
+            "❄️"
+          ],
+          "src": 43
+        },
+        {
+          "id": "sc03-022",
+          "type": "effect",
+          "effect": "streetlights_flicker_out",
+          "params": {
+            "desc": "lampu jalan berkedip liar lalu padam satu per satu"
+          },
+          "src": 44
+        },
+        {
+          "id": "sc03-023",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Ribuan butir air hujan menggantung kaku di udara, berkilau samar di bawah cahaya lampu jalan yang mendadak berkedip-kedip liar sebelum akhirnya padam satu per satu. Gue memberanikan diri mengulurkan jari telunjuk, menyentuh salah satu tetes air yang melayang di depan hidung gue. Dingin. Padat. Kayak butiran kaca.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "mengulurkan jari telunjuk menyentuh tetes air yang melayang: dingin, padat, seperti butiran kaca"
+            }
+          ],
+          "src": 44
+        },
+        {
+          "id": "sc03-024",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Ini... ini apaan sih, anjir?!",
+          "tag": [
+            "suara Ruhmi pecah, tangannya langsung mencengkeram lengan Via erat-erat."
+          ],
+          "action": "suara pecah; mencengkeram lengan Via erat-erat",
+          "target": "all",
+          "expression": "terrified",
+          "delivery": "cracking",
+          "src": 45
+        },
+        {
+          "id": "sc03-025",
+          "type": "dialogue",
+          "speaker": "ruhmi",
+          "text": "Prank siapa nih?! Nggak lucu woy!",
+          "target": "all",
+          "expression": "terrified",
+          "emoji": [
+            "😱"
+          ],
+          "src": 45
+        },
+        {
+          "id": "sc03-026",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Ini bukan prank, Mi,",
+          "tag": [
+            "desis Syahid. Entah kenapa dia langsung melangkah maju sedikit di depan kami, matanya menatap langit malam dengan sorot waspada luar biasa."
+          ],
+          "action": "mendesis; melangkah maju sedikit di depan kelompok, menatap langit malam dengan sangat waspada",
+          "target": "ruhmi",
+          "expression": "wary",
+          "delivery": "hiss",
+          "src": 46
+        },
+        {
+          "id": "sc03-027",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Rapat semua! Jangan misah!",
+          "target": "all",
+          "expression": "wary",
+          "delivery": "command",
+          "src": 46
+        }
+      ]
+    },
+    {
+      "id": "sc04",
+      "title": "Langit Terbelah",
+      "location": "gang_warkop",
+      "time": {
+        "desc": "lanjutan langsung sc03",
+        "src": [
+          47
+        ]
+      },
+      "weather": {
+        "rain": "frozen",
+        "temperature": "cold",
+        "src": [
+          43
+        ]
+      },
+      "mood": "horror",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "entities": [
+        "suara_retakan"
+      ],
+      "props": [
+        {
+          "id": "jaket_syahid",
+          "desc": "kerah jaketnya diraih Nidzar",
+          "holder": "syahid",
+          "src": [
+            53
+          ]
+        }
+      ],
+      "src": {
+        "from": 47,
+        "to": 54
+      },
+      "lines": [
+        {
+          "id": "sc04-001",
+          "type": "effect",
+          "effect": "sky_rift",
+          "params": {
+            "colors": [
+              "ungu pekat",
+              "hitam legam"
+            ],
+            "desc": "retakan raksasa merobek awan malam di atas kota; bukan petir biasa"
+          },
+          "src": 47
+        },
+        {
+          "id": "sc04-002",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Tepat saat itu, langit hitam di atas kota terbelah.",
+          "emoji": [
+            "⚡",
+            "🌑"
+          ],
+          "src": 47
+        },
+        {
+          "id": "sc04-003",
+          "type": "sfx",
+          "sound": "rumble_low",
+          "desc": "gemuruh rendah yang menggetarkan tulang dada",
+          "src": 48
+        },
+        {
+          "id": "sc04-004",
+          "type": "effect",
+          "effect": "miasma",
+          "params": {
+            "desc": "hawa pekat, sesak, dan mencekam tumpah dari celah retakan"
+          },
+          "src": 48
+        },
+        {
+          "id": "sc04-005",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Bukan petir biasa. Sebuah retakan raksasa berwarna ungu pekat dan hitam legam merobek awan malam dengan suara gemuruh rendah yang bikin tulang dada gue ikut bergetar hebat. Dari celah retakan itu, hawa pekat yang sesak dan mencekam tumpah ke bawah—membawa bisikan berat yang menggema langsung di dalam kepala kami, dingin, kuno, dan penuh kebencian, seolah sesuatu yang sangat besar sedang terbangun dari tidur panjangnya dan menatap tepat ke arah kami.",
+          "emoji": [
+            "👁️"
+          ],
+          "src": 48
+        },
+        {
+          "id": "sc04-006",
+          "type": "dialogue",
+          "speaker": "suara_retakan",
+          "text": "...Terpanggil... ke tepi kehancuran...",
+          "target": "all",
+          "delivery": "whisper_in_head",
+          "src": 49
+        },
+        {
+          "id": "sc04-007",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "AARGH! Kepala gue!",
+          "tag": [
+            "gue menjerit sambil memegangi pelipis yang mendadak terasa ditusuk ribuan jarum."
+          ],
+          "action": "menjerit sambil memegangi pelipis yang terasa ditusuk ribuan jarum",
+          "expression": "pain",
+          "delivery": "scream",
+          "src": 50
+        },
+        {
+          "id": "sc04-008",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Di sebelah gue, Via terhuyung jatuh berlutut, dan Ruhmi menutup kedua telinganya sambil menangis ketakutan.",
+          "actions": [
+            {
+              "character": "via",
+              "action": "terhuyung jatuh berlutut"
+            },
+            {
+              "character": "ruhmi",
+              "action": "menutup kedua telinga sambil menangis ketakutan",
+              "expression": "crying"
+            }
+          ],
+          "src": 50
+        },
+        {
+          "id": "sc04-009",
+          "type": "effect",
+          "effect": "ground_vortex",
+          "params": {
+            "desc": "aspal melunak seperti lumpur hitam lalu runtuh menjadi pusaran kegelapan tanpa dasar"
+          },
+          "src": 51
+        },
+        {
+          "id": "sc04-010",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Belum sempat kami berlari, aspal keras di bawah kaki kami mendadak melunak seperti lumpur hitam—lalu runtuh terbuka menjadi pusaran kegelapan tanpa dasar!",
+          "emoji": [
+            "🕳️",
+            "💥"
+          ],
+          "src": 51
+        },
+        {
+          "id": "sc04-011",
+          "type": "dialogue",
+          "speaker": "jayanur",
+          "text": "PEGANGAN!",
+          "tag": [
+            "teriak Jayanur sekuat tenaga."
+          ],
+          "action": "berteriak sekuat tenaga",
+          "target": "all",
+          "expression": "desperate",
+          "delivery": "shout",
+          "src": 52
+        },
+        {
+          "id": "sc04-012",
+          "type": "effect",
+          "effect": "gravity_fall",
+          "params": {
+            "desc": "gravitasi menarik brutal ke bawah; tubuh meluncur jatuh ke kehampaan"
+          },
+          "src": 53
+        },
+        {
+          "id": "sc04-013",
+          "type": "sfx",
+          "sound": "group_scream",
+          "desc": "teriakan panik",
+          "src": 53
+        },
+        {
+          "id": "sc04-014",
+          "type": "effect",
+          "effect": "light_flash",
+          "params": {
+            "color": "ungu",
+            "desc": "cahaya ungu menyilaukan; pusaran cahaya menelan semuanya"
+          },
+          "src": 53
+        },
+        {
+          "id": "sc04-015",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gravitasi seketika ditarik brutal ke bawah. Tubuh kami meluncur jatuh ke dalam kehampaan. Di tengah teriakan panik dan cahaya ungu yang menyilaukan mata, gue nekat mengulurkan kedua tangan—satu berhasil mencengkeram pergelangan tangan Via dengan erat, sementara tangan gue yang lain meraih kerah jaket Syahid tepat sebelum pusaran cahaya itu menelan kami semua bulat-bulat.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "mengulurkan kedua tangan: mencengkeram pergelangan tangan Via dan meraih kerah jaket Syahid"
+            },
+            {
+              "character": "all",
+              "action": "ditelan pusaran cahaya"
+            }
+          ],
+          "src": 53
+        },
+        {
+          "id": "sc04-016",
+          "type": "effect",
+          "effect": "light_flash",
+          "params": {
+            "color": "putih"
+          },
+          "src": 54
+        },
+        {
+          "id": "sc04-017",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Semuanya berubah putih menyilaukan.",
+          "src": 54
+        },
+        {
+          "id": "sc04-018",
+          "type": "effect",
+          "effect": "fade",
+          "params": {
+            "to": "black"
+          },
+          "src": 54
+        },
+        {
+          "id": "sc04-019",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Lalu gelap total.",
+          "src": 54
+        }
+      ]
+    },
+    {
+      "id": "sc05",
+      "title": "Dunia Asing",
+      "location": "hutan_purba",
+      "time": {
+        "desc": "malam (dunia asing; dua bulan di langit)",
+        "src": [
+          63
+        ]
+      },
+      "weather": {
+        "fog": "cold",
+        "temperature": "cold",
+        "src": [
+          56,
+          59
+        ]
+      },
+      "mood": "bewildered",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "blocking": [
+        {
+          "character": [
+            "ruhmi",
+            "jayanur",
+            "via",
+            "syahid"
+          ],
+          "action": "tergeletak tidak jauh dari Nidzar di atas rumput",
+          "src": 60
+        }
+      ],
+      "src": {
+        "from": 55,
+        "to": 64
+      },
+      "lines": [
+        {
+          "id": "sc05-001",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Uhuk... uhuk! Anjir... punggung gue...",
+          "action": "terbatuk, masih dalam gelap",
+          "expression": "dizzy",
+          "delivery": "cough",
+          "speakerInferred": {
+            "reason": "baris 56: 'Gue terbatuk keras'"
+          },
+          "emoji": [
+            "😵‍💫",
+            "💥"
+          ],
+          "src": 55
+        },
+        {
+          "id": "sc05-002",
+          "type": "effect",
+          "effect": "fade",
+          "params": {
+            "from": "black",
+            "style": "eyelid_open",
+            "desc": "kelopak mata dipaksa terbuka perlahan"
+          },
+          "src": 56
+        },
+        {
+          "id": "sc05-003",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gue terbatuk keras, merasakan bau tanah basah, lumut, dan udara dingin yang tajam banget menusuk hidung. Sambil meringis kesakitan, gue memaksa kelopak mata gue terbuka perlahan.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "terbatuk keras, meringis, membuka mata perlahan"
+            }
+          ],
+          "expression": "pain",
+          "src": 56
+        },
+        {
+          "id": "sc05-004",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gue berharap melihat plafon putih rumah sakit, atau minimal aspal gang Warkop Bang Udin dengan muka panik warga sekitar.",
+          "src": 57
+        },
+        {
+          "id": "sc05-005",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Nihil.",
+          "src": 58
+        },
+        {
+          "id": "sc05-006",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Di sekeliling gue bukan bangunan, bukan tiang listrik, bukan pula deretan motor matic. Kami tergeletak di atas hamparan rumput liar berwarna kebiruan di tengah hutan purba raksasa. Pohon-pohon di sekitar sini menjulang setinggi gedung pencakar langit dengan batang hitam melintir dan dedaunan pucat yang berpendar tipis di balik kabut dingin.",
+          "actions": [
+            {
+              "character": "all",
+              "action": "tergeletak di atas rumput liar kebiruan"
+            }
+          ],
+          "emoji": [
+            "🌲",
+            "🌫️"
+          ],
+          "src": 59
+        },
+        {
+          "id": "sc05-007",
+          "type": "dialogue",
+          "speaker": "nidzar",
+          "text": "Via... Ruhmi... Jay... Hid...",
+          "tag": [
+            "gue bangkit dengan lutut gemetar, panik mengedarkan pandangan."
+          ],
+          "action": "bangkit dengan lutut gemetar, panik mengedarkan pandangan",
+          "target": "all",
+          "expression": "panicked",
+          "delivery": "calling",
+          "src": 60
+        },
+        {
+          "id": "sc05-008",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Syukurlah—mereka berempat tergeletak nggak jauh dari gue, mulai mengerang dan terbangun satu per satu dengan wajah penuh debu dan kebingungan total.",
+          "actions": [
+            {
+              "character": [
+                "ruhmi",
+                "jayanur",
+                "via",
+                "syahid"
+              ],
+              "action": "mengerang dan terbangun satu per satu; wajah penuh debu, kebingungan"
+            }
+          ],
+          "expression": "relieved",
+          "src": 60
+        },
+        {
+          "id": "sc05-009",
+          "type": "dialogue",
+          "speaker": "via",
+          "text": "Kita... di mana, Dzar?",
+          "tag": [
+            "gumam Via lirih sambil memeluk bahunya yang gemetar."
+          ],
+          "action": "bergumam lirih sambil memeluk bahunya yang gemetar",
+          "target": "nidzar",
+          "expression": "scared",
+          "delivery": "murmur",
+          "src": 61
+        },
+        {
+          "id": "sc05-010",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Gue nggak bisa menjawab. Tenggorokan gue tercekat total waktu gue mendongak menatap langit di atas puncak pepohonan raksasa itu.",
+          "actions": [
+            {
+              "character": "nidzar",
+              "action": "tidak bisa menjawab, tenggorokan tercekat, mendongak menatap langit"
+            }
+          ],
+          "expression": "stunned",
+          "src": 62
+        },
+        {
+          "id": "sc05-011",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Langitnya berwarna ungu kelam penuh taburan bintang asing yang belum pernah gue lihat seumur hidup. Dan di tengah-tengahnya, menggantung dua buah bulan raksasa—satu berwarna perak pucat, dan satu lagi berwarna merah darah dengan retakan besar membelah permukaannya persis seperti kaca pecah.",
+          "emoji": [
+            "🌕",
+            "🩸",
+            "🌙"
+          ],
+          "src": 63
+        },
+        {
+          "id": "sc05-012",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Gila...",
+          "tag": [
+            "bisik Syahid dengan napas tertahan."
+          ],
+          "action": "berbisik dengan napas tertahan",
+          "target": "all",
+          "expression": "awed",
+          "delivery": "whisper",
+          "src": 64
+        },
+        {
+          "id": "sc05-013",
+          "type": "dialogue",
+          "speaker": "syahid",
+          "text": "Ini... bukan Bumi, kan?",
+          "target": "all",
+          "expression": "awed",
+          "delivery": "whisper",
+          "src": 64
+        }
+      ]
+    },
+    {
+      "id": "sc06",
+      "title": "Mata Kuning di Balik Kabut",
+      "location": "hutan_purba",
+      "time": {
+        "desc": "lanjutan langsung sc05",
+        "src": [
+          65
+        ]
+      },
+      "weather": {
+        "fog": "cold",
+        "temperature": "cold",
+        "src": [
+          67
+        ]
+      },
+      "mood": "threat",
+      "cast": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "entities": [
+        "makhluk_mata_kuning"
+      ],
+      "src": {
+        "from": 65,
+        "to": 68
+      },
+      "lines": [
+        {
+          "id": "sc06-001",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Belum sempat satu pun dari kami mencerna kegilaan di depan mata, suara gemerisik keras mendadak terdengar dari balik semak belukar gelap sekitar sepuluh meter di depan kami.",
+          "src": 65
+        },
+        {
+          "id": "sc06-002",
+          "type": "sfx",
+          "sound": "bush_crack",
+          "text": "KRAAAK...",
+          "source": "makhluk_mata_kuning",
+          "desc": "gemerisik keras dari balik semak belukar gelap, sekitar sepuluh meter di depan",
+          "emoji": [
+            "🌿",
+            "👀"
+          ],
+          "src": 66
+        },
+        {
+          "id": "sc06-003",
+          "type": "sfx",
+          "sound": "footsteps_heavy",
+          "source": "makhluk_mata_kuning",
+          "desc": "langkah kaki berat",
+          "src": 67
+        },
+        {
+          "id": "sc06-004",
+          "type": "sfx",
+          "sound": "metal_clank",
+          "source": "makhluk_mata_kuning",
+          "desc": "dentingan logam beradu",
+          "src": 67
+        },
+        {
+          "id": "sc06-005",
+          "type": "sfx",
+          "sound": "growl_low",
+          "source": "makhluk_mata_kuning",
+          "desc": "geraman rendah, serak, dalam; bukan suara hewan yang dikenal",
+          "src": 67
+        },
+        {
+          "id": "sc06-006",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Suara langkah kaki yang berat—disertai dentingan logam beradu dan geraman rendah yang serak, dalam, dan jelas-jelas bukan suara hewan mana pun yang pernah ada di kebun binatang Ragunan—perlahan mendekat dari balik kabut.",
+          "src": 67
+        },
+        {
+          "id": "sc06-007",
+          "type": "effect",
+          "effect": "eyes_glow",
+          "target": "makhluk_mata_kuning",
+          "params": {
+            "color": "kuning menyala",
+            "desc": "sepasang mata terbuka di dalam kegelapan, mengunci ke arah kelima tokoh"
+          },
+          "src": 68
+        },
+        {
+          "id": "sc06-008",
+          "type": "narration",
+          "speaker": "nidzar",
+          "text": "Sepasang mata kuning menyala tiba-tiba terbuka di dalam kegelapan, mengunci tepat ke arah kami berlima.",
+          "emoji": [
+            "🟡",
+            "🔥"
+          ],
+          "src": 68
+        }
+      ]
+    }
+  ],
+  "end": {
+    "text": "Bersambung...",
+    "src": 69
+  }
+}

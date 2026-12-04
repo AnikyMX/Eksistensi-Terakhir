@@ -1,0 +1,379 @@
+{
+  "characters": [
+    {
+      "id": "nidzar",
+      "name": "Nidzar",
+      "aliases": [
+        "Nidzar",
+        "Dzar"
+      ],
+      "role": "narator orang pertama ('gue')",
+      "gender": "laki-laki",
+      "genderBy": "keputusan penulis (sesi 1), tidak tertulis di teks Ep 1",
+      "firstEpisode": 1,
+      "design": {
+        "outfit": [
+          {
+            "item": "jaket denim",
+            "note": "dipakai tiga minggu berturut-turut sampai tipis; disebut 'jaket hoki'",
+            "src": [
+              33,
+              34,
+              35
+            ]
+          }
+        ]
+      },
+      "traits": [
+        {
+          "desc": "jahil, suka merebut gorengan teman ('tukang palak gorengan')",
+          "src": [
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "desc": "canggung dan jinak saat diperhatikan Via",
+          "src": [
+            10,
+            11
+          ]
+        },
+        {
+          "desc": "menengahi konflik di tongkrongan",
+          "src": [
+            26
+          ]
+        },
+        {
+          "desc": "nekat meraih teman saat bahaya",
+          "src": [
+            53
+          ]
+        }
+      ],
+      "src": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "ruhmi",
+      "name": "Ruhmi",
+      "aliases": [
+        "Ruhmi",
+        "Mi"
+      ],
+      "role": "anggota tongkrongan",
+      "gender": "perempuan",
+      "genderBy": "keputusan penulis (sesi 1), tidak tertulis di teks Ep 1",
+      "firstEpisode": 1,
+      "design": {
+        "hair": {
+          "length": "sepunggung",
+          "src": [
+            5
+          ]
+        }
+      },
+      "traits": [
+        {
+          "desc": "gampang ngegas",
+          "src": [
+            5,
+            6
+          ]
+        },
+        {
+          "desc": "suka scroll gosip artis",
+          "src": [
+            4
+          ]
+        },
+        {
+          "desc": "melotot dan pipinya menggembung saat kesal",
+          "src": [
+            5
+          ]
+        },
+        {
+          "desc": "gengsi tapi peduli; lega setelah konflik reda",
+          "src": [
+            8,
+            31
+          ]
+        },
+        {
+          "desc": "punya kelas pagi",
+          "src": [
+            31
+          ]
+        }
+      ],
+      "src": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "jayanur",
+      "name": "Jayanur",
+      "aliases": [
+        "Jayanur",
+        "Jay"
+      ],
+      "epithets": [
+        {
+          "text": "pak ustaz modern",
+          "by": "nidzar",
+          "src": [
+            7
+          ]
+        }
+      ],
+      "role": "anggota tongkrongan",
+      "gender": "laki-laki",
+      "genderSrc": [
+        6
+      ],
+      "firstEpisode": 1,
+      "design": {
+        "accessories": [
+          {
+            "item": "kacamata tipis",
+            "src": [
+              6,
+              30
+            ]
+          }
+        ],
+        "posture": {
+          "desc": "duduk paling tegak di antara semua",
+          "src": [
+            6
+          ]
+        }
+      },
+      "traits": [
+        {
+          "desc": "kalem dan rasional",
+          "src": [
+            6
+          ]
+        },
+        {
+          "desc": "minum kopi hitam",
+          "src": [
+            6,
+            17
+          ]
+        },
+        {
+          "desc": "cara bicara kaku tapi peduli",
+          "src": [
+            20,
+            26,
+            30
+          ]
+        },
+        {
+          "desc": "kebiasaan membenarkan letak kacamata",
+          "src": [
+            30
+          ]
+        }
+      ],
+      "src": [
+        6
+      ]
+    },
+    {
+      "id": "via",
+      "name": "Via",
+      "aliases": [
+        "Via",
+        "Vi"
+      ],
+      "role": "anggota tongkrongan",
+      "gender": "perempuan",
+      "genderBy": "keputusan penulis (sesi 1), tidak tertulis di teks Ep 1",
+      "firstEpisode": 1,
+      "design": {
+        "accessories": [
+          {
+            "item": "tas selempang",
+            "note": "berisi tisu basah dan plester luka",
+            "src": [
+              27
+            ]
+          }
+        ]
+      },
+      "traits": [
+        {
+          "desc": "lembut, senyum tipis yang menenangkan",
+          "src": [
+            9
+          ]
+        },
+        {
+          "desc": "menenangkan tapi tegas",
+          "src": [
+            27
+          ]
+        },
+        {
+          "desc": "perhatian pada teman",
+          "src": [
+            9,
+            27
+          ]
+        }
+      ],
+      "src": [
+        9
+      ]
+    },
+    {
+      "id": "syahid",
+      "name": "Syahid",
+      "aliases": [
+        "Syahid",
+        "Hid"
+      ],
+      "role": "anggota tongkrongan",
+      "gender": "laki-laki",
+      "genderSrc": [
+        16
+      ],
+      "status": {
+        "desc": "semester akhir",
+        "src": [
+          20
+        ]
+      },
+      "firstEpisode": 1,
+      "design": {
+        "outfit": [
+          {
+            "item": "jaket berkerah",
+            "src": [
+              53
+            ]
+          }
+        ]
+      },
+      "traits": [
+        {
+          "desc": "kebiasaan memutar korek gas di jari",
+          "src": [
+            16
+          ]
+        },
+        {
+          "desc": "temperamental, memendam tekanan dari segala arah",
+          "src": [
+            22,
+            23,
+            29
+          ]
+        },
+        {
+          "desc": "dituduh berantem dengan anak tongkrongan blok sebelah",
+          "src": [
+            20
+          ]
+        },
+        {
+          "desc": "protektif dan waspada saat bahaya",
+          "src": [
+            46
+          ]
+        },
+        {
+          "desc": "sorot mata sesaat gelap, dingin, dan asing (misteri)",
+          "src": [
+            25
+          ]
+        }
+      ],
+      "src": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "bang_udin",
+      "name": "Bang Udin",
+      "aliases": [
+        "Bang Udin"
+      ],
+      "role": "abang pemilik Warkop Bang Udin",
+      "gender": "laki-laki",
+      "genderSrc": [
+        2
+      ],
+      "genderNote": "sebutan 'Bang' / 'abang warkop'",
+      "firstEpisode": 1,
+      "design": {},
+      "traits": [
+        {
+          "desc": "mie instan buatannya terkenal enak",
+          "src": [
+            2
+          ]
+        }
+      ],
+      "src": [
+        2,
+        14,
+        26
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "id": "suara_retakan",
+      "name": "Suara dari retakan langit",
+      "kind": "voice",
+      "firstEpisode": 1,
+      "desc": "bisikan berat yang menggema langsung di dalam kepala; dingin, kuno, penuh kebencian; kesan sesuatu yang sangat besar terbangun dari tidur panjang dan menatap mereka",
+      "src": [
+        48,
+        49
+      ]
+    },
+    {
+      "id": "makhluk_mata_kuning",
+      "name": "Makhluk bermata kuning",
+      "kind": "creature",
+      "firstEpisode": 1,
+      "desc": "langkah kaki berat, dentingan logam beradu, geraman rendah yang serak dan dalam (bukan suara hewan yang dikenal), sepasang mata kuning menyala",
+      "src": [
+        65,
+        67,
+        68
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "lima_sekawan",
+      "members": [
+        "nidzar",
+        "ruhmi",
+        "jayanur",
+        "via",
+        "syahid"
+      ],
+      "desc": "lima sekawan yang nongkrong di Warkop Bang Udin ('kami berlima')",
+      "src": [
+        14,
+        32,
+        68
+      ]
+    }
+  ]
+}
