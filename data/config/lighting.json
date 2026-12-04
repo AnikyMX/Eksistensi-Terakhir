@@ -1,0 +1,27 @@
+{
+  "note": "Preset cahaya netral SEMENTARA untuk Fondasi. Cahaya per lokasi ditambahkan di langkah aset. Sudut dalam derajat: azimuth diputar dari +Z dunia, elevation di atas horizon.",
+  "default": "neutral_day",
+  "shadow": { "mapSize": 2048, "bias": -0.0005, "normalBias": 0.02, "area": 14, "distance": 30, "near": 0.5, "far": 80 },
+  "presets": {
+    "neutral_day": {
+      "background": "#8fa3b8",
+      "hemisphere": { "sky": "#dfe9f5", "ground": "#4a4238", "intensity": 1.2 },
+      "key":  { "color": "#fff3e0", "intensity": 2.4, "azimuth": 35,   "elevation": 50, "castShadow": true },
+      "fill": { "color": "#cfe0ff", "intensity": 0.5, "azimuth": -120, "elevation": 20 },
+      "rim":  { "color": "#ffffff", "intensity": 0.8, "azimuth": 180,  "elevation": 35 },
+      "fog":  { "type": "exp2", "color": "#8fa3b8", "density": 0.012 },
+      "practicals": []
+    },
+    "neutral_night": {
+      "background": "#0b0e16",
+      "hemisphere": { "sky": "#2a3550", "ground": "#0d0b0a", "intensity": 0.35 },
+      "key":  { "color": "#9fb4ff", "intensity": 0.6, "azimuth": -40, "elevation": 40, "castShadow": true },
+      "fill": { "color": "#3a4a70", "intensity": 0.2, "azimuth": 140, "elevation": 15 },
+      "rim":  { "color": "#c8d4ff", "intensity": 0.7, "azimuth": 180, "elevation": 30 },
+      "fog":  { "type": "exp2", "color": "#0b0e16", "density": 0.03 },
+      "practicals": [
+        { "id": "uji_lampu", "type": "point", "color": "#ffd08a", "intensity": 6, "distance": 12, "decay": 2, "position": [2.5, 3, 1.5], "castShadow": false }
+      ]
+    }
+  }
+}

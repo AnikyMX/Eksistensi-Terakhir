@@ -1,0 +1,13 @@
+# Member JS/DOM/Vite yang sah tetapi tidak muncul di source three.js / three-vrm.
+# Setiap entri diverifikasi, bukan dari ingatan (sesi Fondasi, Chromium 158 + Vite 8.4.1).
+classList        # Element.prototype.classList, dicek di Chromium headless
+replaceChildren  # Element.prototype.replaceChildren, dicek di Chromium headless
+fromEntries      # Object.fromEntries, dicek di Chromium headless
+hypot            # Math.hypot, dicek di Chromium headless
+glob             # import.meta.glob, node_modules/vite/types/importGlob.d.ts (opsi eager, import)
+className        # Element.prototype.className, dicek di Chromium headless
+textContent      # Node.prototype.textContent, dicek di Chromium headless
+getElementById   # Document.prototype.getElementById, dicek di Chromium headless
+devicePixelRatio # window.devicePixelRatio, dicek di Chromium headless
+every            # Array.prototype.every, dicek di Chromium headless
+observe          # ResizeObserver.prototype.observe, dicek di Chromium headless

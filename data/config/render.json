@@ -1,0 +1,12 @@
+{
+  "note": "Nilai netral SEMENTARA; ditetapkan ulang saat diskusi gaya seni (sesi Sistem Karakter).",
+  "aspect": [16, 9],
+  "letterboxColor": "#000000",
+  "clearColor": "#20232a",
+  "pixelRatioMax": 2,
+  "antialias": true,
+  "outputColorSpace": "SRGB",
+  "toneMapping": "Neutral",
+  "exposure": 1.0,
+  "shadows": { "enabled": true, "type": "PCF" }
+}
