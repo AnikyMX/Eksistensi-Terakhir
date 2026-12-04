@@ -1,12 +1,18 @@
 {
-  "note": "Nilai netral SEMENTARA; ditetapkan ulang saat diskusi gaya seni (sesi Sistem Karakter).",
-  "aspect": [16, 9],
+  "note": "Gaya seni: anime cel-shaded (MToon) — diputuskan sesi 3. Tone mapping ACES Filmic dipilih penulis (sesi 3). Intensitas cahaya per lokasi ditetapkan di sesi Lokasi & Efek.",
+  "aspect": [
+    16,
+    9
+  ],
   "letterboxColor": "#000000",
   "clearColor": "#20232a",
   "pixelRatioMax": 2,
   "antialias": true,
   "outputColorSpace": "SRGB",
-  "toneMapping": "Neutral",
+  "toneMapping": "ACESFilmic",
   "exposure": 1.0,
-  "shadows": { "enabled": true, "type": "PCF" }
+  "shadows": {
+    "enabled": true,
+    "type": "PCF"
+  }
 }

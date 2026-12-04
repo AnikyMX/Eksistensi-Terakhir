@@ -115,7 +115,7 @@ export class CameraRig {
     const width = Math.hypot(m.size.x, m.size.z);
     const distance = Math.max(
       (yTop - yBottom) / (2 * tanHalf * preset.fill),
-      width / (2 * tanHalf * this.aspect * preset.fill),
+      preset.fitWidth ? width / (2 * tanHalf * this.aspect * preset.fill) : 0,
     );
     const frameHeight = 2 * distance * tanHalf;
     const lookAt = new Vector3(m.center.x, yTop + (preset.headroom - 0.5) * frameHeight, m.center.z);

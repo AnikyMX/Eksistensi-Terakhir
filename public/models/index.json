@@ -1,0 +1,19 @@
+{
+  "models": {
+    "manekin_l": {
+      "file": "manekin_l.vrm",
+      "source": "uji",
+      "name": "Manekin L",
+      "bytes": 1780620,
+      "triangles": 51676
+    },
+    "manekin_p": {
+      "file": "manekin_p.vrm",
+      "source": "uji",
+      "name": "Manekin P",
+      "bytes": 1621560,
+      "triangles": 47671
+    }
+  },
+  "note": "Dibuat otomatis oleh tools/build_models.mjs — jangan disunting manual."
+}

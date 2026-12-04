@@ -1,0 +1,10 @@
+{
+  "note": "Pengaturan runtime sistem karakter. Model dibuat oleh generator (data/config/charagen.json) ke public/models/; daftar model dibuat otomatis (models/index.json). Placeholder per gender disetujui penulis (sesi 3).",
+  "modelDir": "models/",
+  "manifest": "models/index.json",
+  "placeholders": {
+    "laki-laki": "manekin_l",
+    "perempuan": "manekin_p"
+  },
+  "standInFallback": true
+}

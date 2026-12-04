@@ -27,6 +27,22 @@ export class Sandbox {
     this.#bindKeys();
     app.cameraRig.onChange(() => this.#refreshHud());
     this.shoot();
+    this.ready = this.#loadModels();
+  }
+
+  // Ganti kapsul dengan model VRM (model tokoh atau placeholder menurut gender), lalu bidik ulang.
+  async #loadModels() {
+    const results = await Promise.all(this.standIns.map(async (group) => {
+      const inst = await this.app.characters.spawn(group.name, { parent: group });
+      if (!inst) return 'kapsul';
+      for (const child of [...group.children]) if (child.isMesh) child.removeFromParent();
+      group.userData.model = inst.placeholder ? `${inst.model} (placeholder)` : inst.model;
+      return group.userData.model;
+    }));
+    this.models = results;
+    this.shoot();
+    this.#refreshHud();
+    return results;
   }
 
   #buildGround() {
@@ -126,6 +142,7 @@ export class Sandbox {
         : `Kamera: sinematik · shot ${this.shotType} · subjek ${subject?.userData.label ?? '-'}`,
     );
     this.hud.set('light', `Cahaya: ${this.app.lighting.name}`);
+    this.hud.set('models', `Model: ${this.standIns.map((g) => `${g.userData.label} = ${g.userData.model ?? 'memuat…'}`).join(' · ')}`);
     this.hud.set('data', `Data: ${this.app.registry.summary()}`);
     this.hud.set(
       'keys',

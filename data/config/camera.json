@@ -1,5 +1,5 @@
 {
-  "note": "Preset kamera. 'solver' = cara menghitung shot: framing (subjek dibingkai), over_shoulder (dari balik bahu subjek ke target), pov (dari mata subjek). Jarak dihitung dari framing: 'span' = bagian tinggi subjek [bawah, atas] (0 = kaki, 1 = puncak kepala), 'fill' = porsi tinggi frame yang diisi span, 'headroom' = ruang di atas span (porsi tinggi frame). Sudut dalam derajat; azimuth 0 = depan subjek, elevation positif = kamera di atas.",
+  "note": "Preset kamera. 'solver' = cara menghitung shot: framing (subjek dibingkai), over_shoulder (dari balik bahu subjek ke target), pov (dari mata subjek). Jarak dihitung dari framing: 'span' = bagian tinggi subjek [bawah, atas] (0 = kaki, 1 = puncak kepala), 'fill' = porsi tinggi frame yang diisi span, 'headroom' = ruang di atas span (porsi tinggi frame). 'fitWidth' = ikut menyesuaikan lebar subjek (untuk shot berkelompok). Sudut dalam derajat; azimuth 0 = depan subjek, elevation positif = kamera di atas.",
   "near": 0.05,
   "far": 2000,
   "filmGauge": 35,
@@ -7,12 +7,12 @@
   "defaultShot": "medium",
   "blend": { "seconds": 1.0, "easing": "inOutCubic" },
   "shots": {
-    "establishing": { "solver": "framing", "focalLength": 18, "span": [0, 1], "fill": 0.25, "headroom": 0.35, "elevation": 14, "azimuth": 0 },
-    "wide":         { "solver": "framing", "focalLength": 24, "span": [0, 1], "fill": 0.5,  "headroom": 0.2,  "elevation": 6,  "azimuth": 0 },
-    "full":         { "solver": "framing", "focalLength": 35, "span": [0, 1], "fill": 0.82, "headroom": 0.08, "elevation": 2,  "azimuth": 0 },
-    "medium":       { "solver": "framing", "focalLength": 50, "span": [0.45, 1], "fill": 0.8, "headroom": 0.08, "elevation": 0, "azimuth": 0 },
-    "closeup":      { "solver": "framing", "focalLength": 85, "span": [0.78, 1], "fill": 0.82, "headroom": 0.06, "elevation": 0, "azimuth": 0 },
-    "extreme_closeup": { "solver": "framing", "focalLength": 100, "span": [0.88, 0.97], "fill": 0.95, "headroom": 0.03, "elevation": 0, "azimuth": 0 },
+    "establishing": { "solver": "framing", "fitWidth": true, "focalLength": 18, "span": [0, 1], "fill": 0.25, "headroom": 0.35, "elevation": 14, "azimuth": 0 },
+    "wide":         { "solver": "framing", "fitWidth": true, "focalLength": 24, "span": [0, 1], "fill": 0.5,  "headroom": 0.2,  "elevation": 6,  "azimuth": 0 },
+    "full":         { "solver": "framing", "fitWidth": false, "focalLength": 35, "span": [0, 1], "fill": 0.82, "headroom": 0.08, "elevation": 2,  "azimuth": 0 },
+    "medium":       { "solver": "framing", "fitWidth": false, "focalLength": 50, "span": [0.45, 1], "fill": 0.8, "headroom": 0.08, "elevation": 0, "azimuth": 0 },
+    "closeup":      { "solver": "framing", "fitWidth": false, "focalLength": 85, "span": [0.78, 1], "fill": 0.82, "headroom": 0.06, "elevation": 0, "azimuth": 0 },
+    "extreme_closeup": { "solver": "framing", "fitWidth": false, "focalLength": 100, "span": [0.88, 0.97], "fill": 0.95, "headroom": 0.03, "elevation": 0, "azimuth": 0 },
     "over_shoulder": { "solver": "over_shoulder", "focalLength": 50, "shoulder": "right", "behind": 0.7, "side": 0.38, "up": 0.08, "lookAt": 0.92 },
     "pov":          { "solver": "pov", "focalLength": 28, "forward": 0.05, "lookDistance": 10 }
   },

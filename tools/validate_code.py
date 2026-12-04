@@ -284,7 +284,7 @@ def main():
             ERR.append(f'config camera.blend.easing tidak dikenal: {cam["blend"]["easing"]}')
         camera_src = read(os.path.join(SRC, 'core', 'camera.js'))
         solvers = set(re.findall(r"solver === '([\w]+)'", camera_src)) | set(re.findall(r"solver !== '([\w]+)'", camera_src))
-        need = {'framing': {'focalLength', 'span', 'fill', 'headroom', 'elevation', 'azimuth'},
+        need = {'framing': {'focalLength', 'span', 'fill', 'headroom', 'elevation', 'azimuth', 'fitWidth'},
                 'over_shoulder': {'focalLength', 'behind', 'side', 'up', 'lookAt', 'shoulder'},
                 'pov': {'focalLength', 'forward', 'lookDistance'}}
         for name, shot in cam['shots'].items():

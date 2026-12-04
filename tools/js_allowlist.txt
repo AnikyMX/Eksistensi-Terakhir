@@ -11,3 +11,24 @@ getElementById   # Document.prototype.getElementById, dicek di Chromium headless
 devicePixelRatio # window.devicePixelRatio, dicek di Chromium headless
 every            # Array.prototype.every, dicek di Chromium headless
 observe          # ResizeObserver.prototype.observe, dicek di Chromium headless
+# Sesi 3 (Sistem Karakter) — diverifikasi di Chromium 158 headless kecuali disebut lain.
+addColorStop          # CanvasGradient.prototype.addColorStop
+beginPath             # CanvasRenderingContext2D.prototype.beginPath
+createLinearGradient  # CanvasRenderingContext2D.prototype.createLinearGradient
+lineCap               # CanvasRenderingContext2D.prototype.lineCap
+restore               # CanvasRenderingContext2D.prototype.restore
+save                  # CanvasRenderingContext2D.prototype.save
+stroke                # CanvasRenderingContext2D.prototype.stroke
+strokeStyle           # CanvasRenderingContext2D.prototype.strokeStyle
+click                 # HTMLElement.prototype.click
+onclick               # HTMLElement.prototype.onclick
+download              # HTMLAnchorElement.prototype.download
+href                  # HTMLAnchorElement.prototype.href
+innerWidth            # window.innerWidth
+innerHeight           # window.innerHeight
+ok                    # Response.prototype.ok
+fromCharCode          # String.fromCharCode
+reduce                # Array.prototype.reduce
+env                   # import.meta.env — node_modules/vite/types/importMeta.d.ts
+BASE_URL              # import.meta.env.BASE_URL — node_modules/vite/types/importMeta.d.ts (baris 15)
+VRMC_vrm              # nama ekstensi glTF, dipakai loader di @pixiv/three-vrm/lib/three-vrm.module.js

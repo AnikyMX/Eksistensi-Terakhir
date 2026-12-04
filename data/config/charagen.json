@@ -1,0 +1,1453 @@
+{
+  "note": "Generator model VRM prosedural bergaya anime cel-shaded. Satuan: 'H' = porsi tinggi badan; 'hh' = porsi tinggi kepala (dagu ke ubun-ubun). Pasangan [maskulin, feminin] diinterpolasi oleh design.body.build (0 = maskulin, 1 = feminin). Sisi kiri (+X, model menghadap +Z) ditulis; 'mirror' membuat sisi kanan. smoothK: body/hand/garment dalam H, head dalam hh; 'k' per primitif menimpa (k kecil = sambungan tidak menggembung). Ketebalan pakaian dalam H; lapisan dalam yang tertutup lapisan luar (garmentLayers) dan kulit yang tertutup pakaian dihapus.",
+  "version": 1,
+  "heads": [
+    7.0,
+    6.8
+  ],
+  "resolution": {
+    "body": 0.009,
+    "hand": 0.0032,
+    "head": 0.004,
+    "hairCap": 0.004,
+    "garment": 0.006,
+    "accessory": 0.004
+  },
+  "smoothK": {
+    "body": 0.02,
+    "hand": 0.006,
+    "head": 0.09,
+    "garment": 0.02
+  },
+  "skinning": {
+    "tau": 0.012,
+    "maxInfluences": 4
+  },
+  "surface": {
+    "projectIterations": 2,
+    "coverMargin": 0.004
+  },
+  "skeleton": {
+    "joints": {
+      "hips": [
+        [
+          0,
+          0.52,
+          0
+        ],
+        [
+          0,
+          0.515,
+          0
+        ]
+      ],
+      "spine": [
+        [
+          0,
+          0.585,
+          0.002
+        ],
+        [
+          0,
+          0.58,
+          0.002
+        ]
+      ],
+      "chest": [
+        [
+          0,
+          0.665,
+          -0.004
+        ],
+        [
+          0,
+          0.655,
+          -0.004
+        ]
+      ],
+      "upperChest": [
+        [
+          0,
+          0.74,
+          -0.008
+        ],
+        [
+          0,
+          0.725,
+          -0.008
+        ]
+      ],
+      "neck": [
+        [
+          0,
+          0.812,
+          -0.012
+        ],
+        [
+          0,
+          0.8,
+          -0.012
+        ]
+      ],
+      "leftShoulder": [
+        [
+          0.02,
+          0.79,
+          -0.01
+        ],
+        [
+          0.018,
+          0.778,
+          -0.01
+        ]
+      ],
+      "leftUpperArm": [
+        [
+          0.104,
+          0.79,
+          -0.012
+        ],
+        [
+          0.09,
+          0.778,
+          -0.012
+        ]
+      ],
+      "leftLowerArm": [
+        [
+          0.268,
+          0.79,
+          -0.015
+        ],
+        [
+          0.246,
+          0.778,
+          -0.015
+        ]
+      ],
+      "leftHand": [
+        [
+          0.408,
+          0.79,
+          -0.012
+        ],
+        [
+          0.38,
+          0.778,
+          -0.012
+        ]
+      ],
+      "leftUpperLeg": [
+        [
+          0.05,
+          0.505,
+          0
+        ],
+        [
+          0.056,
+          0.5,
+          0
+        ]
+      ],
+      "leftLowerLeg": [
+        [
+          0.048,
+          0.28,
+          0.004
+        ],
+        [
+          0.051,
+          0.28,
+          0.004
+        ]
+      ],
+      "leftFoot": [
+        [
+          0.048,
+          0.048,
+          -0.008
+        ],
+        [
+          0.05,
+          0.048,
+          -0.008
+        ]
+      ],
+      "leftToes": [
+        [
+          0.05,
+          0.012,
+          0.07
+        ],
+        [
+          0.052,
+          0.012,
+          0.064
+        ]
+      ]
+    },
+    "headPivot": [
+      0,
+      0.27,
+      -0.06
+    ],
+    "eye": [
+      0.15,
+      0.4,
+      0.24
+    ],
+    "jaw": [
+      0,
+      0.24,
+      0.05
+    ],
+    "handScale": [
+      1.0,
+      0.9
+    ],
+    "fingers": {
+      "Thumb": {
+        "names": [
+          "Metacarpal",
+          "Proximal",
+          "Distal"
+        ],
+        "base": [
+          0.012,
+          -0.008,
+          0.018
+        ],
+        "dir": [
+          0.55,
+          -0.25,
+          0.8
+        ],
+        "segments": [
+          0.022,
+          0.019,
+          0.017
+        ],
+        "radius": [
+          0.0068,
+          0.0056
+        ]
+      },
+      "Index": {
+        "names": [
+          "Proximal",
+          "Intermediate",
+          "Distal"
+        ],
+        "base": [
+          0.052,
+          0,
+          0.018
+        ],
+        "dir": [
+          1,
+          0,
+          0.13
+        ],
+        "segments": [
+          0.024,
+          0.016,
+          0.015
+        ],
+        "radius": [
+          0.0054,
+          0.0044
+        ]
+      },
+      "Middle": {
+        "names": [
+          "Proximal",
+          "Intermediate",
+          "Distal"
+        ],
+        "base": [
+          0.054,
+          0,
+          0.006
+        ],
+        "dir": [
+          1,
+          0,
+          0.02
+        ],
+        "segments": [
+          0.026,
+          0.018,
+          0.016
+        ],
+        "radius": [
+          0.0056,
+          0.0045
+        ]
+      },
+      "Ring": {
+        "names": [
+          "Proximal",
+          "Intermediate",
+          "Distal"
+        ],
+        "base": [
+          0.051,
+          0,
+          -0.006
+        ],
+        "dir": [
+          1,
+          0,
+          -0.1
+        ],
+        "segments": [
+          0.024,
+          0.016,
+          0.015
+        ],
+        "radius": [
+          0.0052,
+          0.0043
+        ]
+      },
+      "Little": {
+        "names": [
+          "Proximal",
+          "Intermediate",
+          "Distal"
+        ],
+        "base": [
+          0.046,
+          0,
+          -0.017
+        ],
+        "dir": [
+          1,
+          0,
+          -0.22
+        ],
+        "segments": [
+          0.018,
+          0.013,
+          0.013
+        ],
+        "radius": [
+          0.0046,
+          0.0038
+        ]
+      }
+    }
+  },
+  "body": [
+    {
+      "name": "pelvis",
+      "type": "ellipsoid",
+      "at": "hips",
+      "offset": [
+        0,
+        -0.012,
+        0.002
+      ],
+      "radii": [
+        [
+          0.078,
+          0.056,
+          0.058
+        ],
+        [
+          0.09,
+          0.062,
+          0.064
+        ]
+      ],
+      "bone": "hips",
+      "k": 0.045
+    },
+    {
+      "name": "buttock",
+      "type": "ellipsoid",
+      "at": "hips",
+      "offset": [
+        0.04,
+        -0.03,
+        -0.03
+      ],
+      "radii": [
+        [
+          0.044,
+          0.05,
+          0.045
+        ],
+        [
+          0.048,
+          0.052,
+          0.046
+        ]
+      ],
+      "bone": "hips",
+      "mirror": true,
+      "k": 0.03
+    },
+    {
+      "name": "abdomen",
+      "type": "ellipsoid",
+      "at": "spine",
+      "offset": [
+        0,
+        0,
+        0.003
+      ],
+      "radii": [
+        [
+          0.07,
+          0.075,
+          0.055
+        ],
+        [
+          0.06,
+          0.07,
+          0.05
+        ]
+      ],
+      "bone": "spine",
+      "k": 0.05
+    },
+    {
+      "name": "ribcage",
+      "type": "ellipsoid",
+      "at": "chest",
+      "offset": [
+        0,
+        0.01,
+        0.004
+      ],
+      "radii": [
+        [
+          0.086,
+          0.085,
+          0.06
+        ],
+        [
+          0.072,
+          0.078,
+          0.055
+        ]
+      ],
+      "bone": "chest",
+      "k": 0.05
+    },
+    {
+      "name": "upperChest",
+      "type": "ellipsoid",
+      "at": "upperChest",
+      "offset": [
+        0,
+        0.012,
+        0
+      ],
+      "radii": [
+        [
+          0.1,
+          0.05,
+          0.058
+        ],
+        [
+          0.082,
+          0.045,
+          0.052
+        ]
+      ],
+      "bone": "upperChest",
+      "k": 0.04
+    },
+    {
+      "name": "bust",
+      "type": "ellipsoid",
+      "at": "upperChest",
+      "offset": [
+        0.036,
+        -0.03,
+        0.042
+      ],
+      "radii": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0.034,
+          0.032,
+          0.03
+        ]
+      ],
+      "bone": "upperChest",
+      "mirror": true,
+      "k": 0.03
+    },
+    {
+      "name": "neck",
+      "type": "capsule",
+      "a": "neck",
+      "b": "head",
+      "aOffset": [
+        0,
+        -0.01,
+        0
+      ],
+      "bOffset": [
+        0,
+        -0.01,
+        0
+      ],
+      "r": [
+        [
+          0.03,
+          0.027
+        ],
+        [
+          0.026,
+          0.023
+        ]
+      ],
+      "bone": "neck",
+      "k": 0.03
+    },
+    {
+      "name": "trapezius",
+      "type": "capsule",
+      "a": "neck",
+      "b": "leftUpperArm",
+      "aOffset": [
+        0,
+        0,
+        -0.005
+      ],
+      "bOffset": [
+        -0.015,
+        0.008,
+        -0.005
+      ],
+      "r": [
+        [
+          0.028,
+          0.026
+        ],
+        [
+          0.022,
+          0.02
+        ]
+      ],
+      "bone": "leftShoulder",
+      "mirror": true,
+      "k": 0.035
+    },
+    {
+      "name": "deltoid",
+      "type": "ellipsoid",
+      "at": "leftUpperArm",
+      "offset": [
+        -0.008,
+        0,
+        0
+      ],
+      "radii": [
+        [
+          0.034,
+          0.033,
+          0.034
+        ],
+        [
+          0.028,
+          0.028,
+          0.028
+        ]
+      ],
+      "bone": "leftUpperArm",
+      "mirror": true,
+      "k": 0.02
+    },
+    {
+      "name": "upperArm",
+      "type": "capsule",
+      "a": "leftUpperArm",
+      "b": "leftLowerArm",
+      "r": [
+        [
+          0.03,
+          0.024
+        ],
+        [
+          0.026,
+          0.02
+        ]
+      ],
+      "bone": "leftUpperArm",
+      "mirror": true,
+      "k": 0.006
+    },
+    {
+      "name": "forearm",
+      "type": "capsule",
+      "a": "leftLowerArm",
+      "b": "leftHand",
+      "r": [
+        [
+          0.024,
+          0.018
+        ],
+        [
+          0.02,
+          0.015
+        ]
+      ],
+      "bone": "leftLowerArm",
+      "mirror": true,
+      "k": 0.006
+    },
+    {
+      "name": "thigh",
+      "type": "capsule",
+      "a": "leftUpperLeg",
+      "b": "leftLowerLeg",
+      "aOffset": [
+        0,
+        0.01,
+        0
+      ],
+      "r": [
+        [
+          0.05,
+          0.035
+        ],
+        [
+          0.054,
+          0.034
+        ]
+      ],
+      "bone": "leftUpperLeg",
+      "mirror": true,
+      "k": 0.012
+    },
+    {
+      "name": "calf",
+      "type": "capsule",
+      "a": "leftLowerLeg",
+      "b": "leftFoot",
+      "r": [
+        [
+          0.035,
+          0.022
+        ],
+        [
+          0.034,
+          0.02
+        ]
+      ],
+      "bone": "leftLowerLeg",
+      "mirror": true,
+      "k": 0.008
+    },
+    {
+      "name": "foot",
+      "type": "capsule",
+      "a": "leftFoot",
+      "b": "leftToes",
+      "aOffset": [
+        0,
+        -0.02,
+        -0.012
+      ],
+      "bOffset": [
+        0,
+        0,
+        -0.012
+      ],
+      "r": [
+        [
+          0.024,
+          0.02
+        ],
+        [
+          0.021,
+          0.018
+        ]
+      ],
+      "bone": "leftFoot",
+      "mirror": true,
+      "k": 0.004
+    },
+    {
+      "name": "toes",
+      "type": "ellipsoid",
+      "at": "leftToes",
+      "offset": [
+        0,
+        0,
+        0.004
+      ],
+      "radii": [
+        [
+          0.026,
+          0.014,
+          0.024
+        ],
+        [
+          0.023,
+          0.012,
+          0.021
+        ]
+      ],
+      "bone": "leftToes",
+      "mirror": true,
+      "k": 0.006
+    }
+  ],
+  "hand": {
+    "palm": {
+      "offset": [
+        0.028,
+        0,
+        0
+      ],
+      "radii": [
+        0.032,
+        0.011,
+        0.03
+      ]
+    },
+    "wrist": {
+      "from": [
+        -0.035,
+        0,
+        0
+      ],
+      "radiusScale": 0.92
+    },
+    "fingerK": 0.0025
+  },
+  "head": {
+    "primitives": [
+      {
+        "name": "cranium",
+        "type": "ellipsoid",
+        "center": [
+          0,
+          0.6,
+          -0.04
+        ],
+        "radii": [
+          [
+            0.4,
+            0.42,
+            0.44
+          ],
+          [
+            0.41,
+            0.42,
+            0.44
+          ]
+        ]
+      },
+      {
+        "name": "face",
+        "type": "ellipsoid",
+        "center": [
+          0,
+          0.36,
+          0.06
+        ],
+        "radii": [
+          [
+            0.33,
+            0.33,
+            0.32
+          ],
+          [
+            0.31,
+            0.33,
+            0.32
+          ]
+        ]
+      },
+      {
+        "name": "chin",
+        "type": "ellipsoid",
+        "center": [
+          0,
+          0.08,
+          0.18
+        ],
+        "radii": [
+          [
+            0.085,
+            0.075,
+            0.075
+          ],
+          [
+            0.07,
+            0.07,
+            0.07
+          ]
+        ]
+      },
+      {
+        "name": "nose",
+        "type": "ellipsoid",
+        "center": [
+          0,
+          0.36,
+          0.355
+        ],
+        "radii": [
+          [
+            0.016,
+            0.04,
+            0.022
+          ],
+          [
+            0.014,
+            0.035,
+            0.02
+          ]
+        ],
+        "k": 0.04
+      },
+      {
+        "name": "ear",
+        "type": "ellipsoid",
+        "center": [
+          0.39,
+          0.44,
+          -0.04
+        ],
+        "radii": [
+          [
+            0.035,
+            0.1,
+            0.065
+          ],
+          [
+            0.032,
+            0.095,
+            0.06
+          ]
+        ],
+        "mirror": true,
+        "k": 0.03
+      },
+      {
+        "name": "neckTop",
+        "type": "capsule",
+        "a": [
+          0,
+          0.22,
+          -0.1
+        ],
+        "b": [
+          0,
+          -0.25,
+          -0.12
+        ],
+        "r": [
+          [
+            0.2,
+            0.2
+          ],
+          [
+            0.17,
+            0.17
+          ]
+        ],
+        "bone": "neck"
+      }
+    ],
+    "skinBone": "head",
+    "neckBone": "neck"
+  },
+  "face": {
+    "textureSize": 256,
+    "surfaceOffset": 0.006,
+    "eye": {
+      "center": [
+        0.155,
+        0.4
+      ],
+      "size": [
+        0.21,
+        0.23
+      ],
+      "tilt": -4,
+      "segments": [
+        8,
+        8
+      ]
+    },
+    "brow": {
+      "center": [
+        0.16,
+        0.56
+      ],
+      "size": [
+        0.21,
+        0.07
+      ],
+      "tilt": 7,
+      "segments": [
+        8,
+        2
+      ]
+    },
+    "mouth": {
+      "center": [
+        0,
+        0.19
+      ],
+      "size": [
+        0.13,
+        0.06
+      ],
+      "tilt": 0,
+      "segments": [
+        6,
+        2
+      ]
+    },
+    "eyeDraw": {
+      "irisRadius": 0.34,
+      "irisCenter": [
+        0.5,
+        0.54
+      ],
+      "pupilRadius": 0.14,
+      "lashWidth": 0.1,
+      "lashColor": "#1a1210",
+      "scleraColor": "#fbfaf7",
+      "highlightColor": "#ffffff",
+      "irisDarken": 0.45,
+      "lowerLash": 0.035,
+      "irisLighten": 0.25,
+      "irisLightenTo": "#ffffff"
+    },
+    "browDraw": {
+      "width": 0.45
+    },
+    "mouthDraw": {
+      "width": 0.06,
+      "color": "#6b3a34",
+      "curve": 0.12
+    },
+    "blink": {
+      "squash": 0.08
+    }
+  },
+  "hair": {
+    "capThickness": 0.03,
+    "hairline": {
+      "front": 0.68,
+      "side": 0.46,
+      "back": 0.2
+    },
+    "collisionMargin": 0.012,
+    "styles": {
+      "short": {
+        "groups": [
+          {
+            "region": "bangs",
+            "count": 9,
+            "theta": [
+              -60,
+              60
+            ],
+            "phi": [
+              22,
+              40
+            ],
+            "length": [
+              0.36,
+              0.46
+            ],
+            "width": 0.2,
+            "thickness": 0.045,
+            "droop": 0.92,
+            "curl": 10
+          },
+          {
+            "region": "side",
+            "count": 4,
+            "theta": [
+              65,
+              118
+            ],
+            "phi": [
+              35,
+              58
+            ],
+            "length": [
+              0.32,
+              0.4
+            ],
+            "width": 0.2,
+            "thickness": 0.045,
+            "droop": 0.9,
+            "curl": 6,
+            "mirror": true
+          },
+          {
+            "region": "top",
+            "count": 8,
+            "theta": [
+              -180,
+              180
+            ],
+            "phi": [
+              4,
+              20
+            ],
+            "length": [
+              0.42,
+              0.52
+            ],
+            "width": 0.22,
+            "thickness": 0.05,
+            "droop": 0.85,
+            "curl": 8
+          },
+          {
+            "region": "back",
+            "count": 10,
+            "theta": [
+              120,
+              240
+            ],
+            "phi": [
+              38,
+              75
+            ],
+            "length": [
+              0.32,
+              0.42
+            ],
+            "width": 0.22,
+            "thickness": 0.05,
+            "droop": 0.92,
+            "curl": 6
+          }
+        ]
+      },
+      "long": {
+        "groups": [
+          {
+            "region": "bangs",
+            "count": 9,
+            "theta": [
+              -60,
+              60
+            ],
+            "phi": [
+              22,
+              40
+            ],
+            "length": [
+              0.4,
+              0.5
+            ],
+            "width": 0.2,
+            "thickness": 0.04,
+            "droop": 0.94,
+            "curl": 8
+          },
+          {
+            "region": "side",
+            "count": 5,
+            "theta": [
+              62,
+              118
+            ],
+            "phi": [
+              35,
+              60
+            ],
+            "length": [
+              1.3,
+              1.6
+            ],
+            "width": 0.22,
+            "thickness": 0.045,
+            "droop": 0.97,
+            "curl": 3,
+            "mirror": true
+          },
+          {
+            "region": "top",
+            "count": 8,
+            "theta": [
+              -180,
+              180
+            ],
+            "phi": [
+              4,
+              20
+            ],
+            "length": [
+              0.5,
+              0.6
+            ],
+            "width": 0.24,
+            "thickness": 0.05,
+            "droop": 0.88,
+            "curl": 6
+          },
+          {
+            "region": "back",
+            "count": 14,
+            "theta": [
+              112,
+              248
+            ],
+            "phi": [
+              35,
+              78
+            ],
+            "length": [
+              1.7,
+              2.1
+            ],
+            "width": 0.26,
+            "thickness": 0.045,
+            "droop": 0.98,
+            "curl": 2
+          }
+        ]
+      }
+    },
+    "clump": {
+      "segments": 16,
+      "ring": 8,
+      "taper": 0.92,
+      "taperPower": 2.2,
+      "lens": 0.35
+    },
+    "hairlineSmooth": 0.03
+  },
+  "garments": {
+    "tshirt": {
+      "slot": "top",
+      "thickness": 0.007,
+      "parts": [
+        "pelvis",
+        "abdomen",
+        "ribcage",
+        "upperChest",
+        "bust",
+        "trapezius",
+        "deltoid",
+        "upperArm"
+      ],
+      "cut": {
+        "upperArm": 0.45
+      },
+      "hem": {
+        "joint": "hips",
+        "offset": 0.005
+      },
+      "neckHole": {
+        "radius": 0.048
+      }
+    },
+    "longsleeve": {
+      "slot": "top",
+      "thickness": 0.007,
+      "parts": [
+        "pelvis",
+        "abdomen",
+        "ribcage",
+        "upperChest",
+        "bust",
+        "trapezius",
+        "deltoid",
+        "upperArm",
+        "forearm"
+      ],
+      "cut": {
+        "forearm": 0.9
+      },
+      "hem": {
+        "joint": "hips",
+        "offset": 0.005
+      },
+      "neckHole": {
+        "radius": 0.048
+      }
+    },
+    "jacket": {
+      "slot": "outer",
+      "thickness": 0.013,
+      "parts": [
+        "pelvis",
+        "abdomen",
+        "ribcage",
+        "upperChest",
+        "bust",
+        "trapezius",
+        "deltoid",
+        "upperArm",
+        "forearm"
+      ],
+      "cut": {
+        "forearm": 0.9
+      },
+      "hem": {
+        "joint": "hips",
+        "offset": -0.02
+      },
+      "neckHole": {
+        "radius": 0.046
+      },
+      "openFront": {
+        "gap": 0.028
+      },
+      "collar": {
+        "radius": 0.056,
+        "tube": 0.011,
+        "tilt": 22,
+        "height": 0.006,
+        "k": 0.01
+      }
+    },
+    "pants": {
+      "slot": "bottom",
+      "thickness": 0.005,
+      "parts": [
+        "pelvis",
+        "buttock",
+        "thigh",
+        "calf"
+      ],
+      "cut": {
+        "calf": 0.93
+      },
+      "waist": {
+        "joint": "hips",
+        "offset": 0.055
+      }
+    },
+    "skirt": {
+      "slot": "bottom",
+      "thickness": 0.006,
+      "parts": [
+        "pelvis",
+        "buttock"
+      ],
+      "waist": {
+        "joint": "hips",
+        "offset": 0.045
+      },
+      "flare": {
+        "length": 0.2,
+        "radiusTop": 0.1,
+        "radiusBottom": 0.155,
+        "depthScale": 0.78
+      }
+    },
+    "sneakers": {
+      "slot": "shoes",
+      "thickness": 0.01,
+      "parts": [
+        "foot",
+        "toes"
+      ],
+      "ankle": {
+        "joint": "leftFoot",
+        "offset": 0.025
+      }
+    }
+  },
+  "accessories": {
+    "glasses": {
+      "rim": [
+        0.17,
+        0.12
+      ],
+      "tube": 0.012,
+      "bridgeLift": 0.02,
+      "forward": 0.06,
+      "lensAlpha": 0.18,
+      "y": 0.405,
+      "superellipse": 3.0,
+      "templeEnd": [
+        0.405,
+        0.45,
+        -0.02
+      ],
+      "margin": 0.02
+    },
+    "slingBag": {
+      "bag": [
+        0.07,
+        0.05,
+        0.022
+      ],
+      "bagRadius": 0.008,
+      "strap": [
+        0.014,
+        0.003
+      ],
+      "offset": 0.004,
+      "hangBelowHips": 0.01,
+      "bagForward": 0.03,
+      "samples": 64
+    }
+  },
+  "mtoon": {
+    "shade": {
+      "multiply": 0.8,
+      "hueShift": -0.025,
+      "saturationAdd": 0.08
+    },
+    "shadingShift": -0.1,
+    "shadingToony": 0.92,
+    "giEqualization": 0.9,
+    "outline": {
+      "mode": "worldCoordinates",
+      "width": 0.0016,
+      "colorMultiply": 0.32,
+      "lightingMix": 1.0
+    },
+    "rim": {
+      "color": "#000000",
+      "lightingMix": 1.0,
+      "fresnelPower": 5.0,
+      "lift": 0.0
+    }
+  },
+  "meta": {
+    "note": "Lisensi ditetapkan penulis (sesi 3): pilihan paling ketat (VRM Public License 1.0).",
+    "authors": [
+      "Eksistensi Terakhir"
+    ],
+    "licenseUrl": "https://vrm.dev/licenses/1.0/",
+    "avatarPermission": "onlyAuthor",
+    "commercialUsage": "personalNonProfit",
+    "creditNotation": "required",
+    "allowRedistribution": false,
+    "modification": "prohibited",
+    "allowExcessivelyViolentUsage": false,
+    "allowExcessivelySexualUsage": false,
+    "allowPoliticalOrReligiousUsage": false,
+    "allowAntisocialOrHateUsage": false
+  },
+  "testModels": {
+    "manekin_l": {
+      "name": "Manekin L",
+      "body": {
+        "height": 1.72,
+        "build": 0.0
+      },
+      "skin": "#e9bf9a",
+      "face": {
+        "eyeColor": "#4a3426",
+        "browColor": "#2a1d18"
+      },
+      "hair": {
+        "style": "short",
+        "color": "#241a16"
+      },
+      "outfit": [
+        {
+          "type": "tshirt",
+          "color": "#e8e4dc"
+        },
+        {
+          "type": "jacket",
+          "color": "#55708f"
+        },
+        {
+          "type": "pants",
+          "color": "#2e3440"
+        },
+        {
+          "type": "sneakers",
+          "color": "#eeeeee"
+        }
+      ],
+      "accessories": [
+        {
+          "type": "glasses",
+          "color": "#2a2a2a"
+        }
+      ]
+    },
+    "manekin_p": {
+      "name": "Manekin P",
+      "body": {
+        "height": 1.6,
+        "build": 1.0
+      },
+      "skin": "#f0caa8",
+      "face": {
+        "eyeColor": "#5a3828",
+        "browColor": "#3a2418"
+      },
+      "hair": {
+        "style": "long",
+        "color": "#3a2418"
+      },
+      "outfit": [
+        {
+          "type": "tshirt",
+          "color": "#c9d6e8"
+        },
+        {
+          "type": "skirt",
+          "color": "#5a4a6a"
+        },
+        {
+          "type": "sneakers",
+          "color": "#ffffff"
+        }
+      ],
+      "accessories": [
+        {
+          "type": "slingBag",
+          "color": "#8a6648",
+          "side": "left"
+        }
+      ]
+    }
+  },
+  "simplifyError": {
+    "body": 0.0005,
+    "hand": 0.00018,
+    "head": 0.00012,
+    "hairCap": 0.0003,
+    "garment": 0.0005,
+    "accessory": 0.0002
+  },
+  "garmentLayers": [
+    "bottom",
+    "top",
+    "outer",
+    "shoes"
+  ],
+  "clipSmooth": 0.008,
+  "lookAt": {
+    "type": "bone",
+    "rangeMapHorizontalInner": {
+      "inputMaxValue": 90,
+      "outputScale": 12
+    },
+    "rangeMapHorizontalOuter": {
+      "inputMaxValue": 90,
+      "outputScale": 14
+    },
+    "rangeMapVerticalDown": {
+      "inputMaxValue": 90,
+      "outputScale": 10
+    },
+    "rangeMapVerticalUp": {
+      "inputMaxValue": 90,
+      "outputScale": 10
+    }
+  }
+}

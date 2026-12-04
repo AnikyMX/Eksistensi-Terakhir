@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "validate": "python3 tools/validate.py && python3 tools/validate_code.py"
+    "validate": "python3 tools/validate.py && python3 tools/validate_code.py && python3 tools/validate_vrm.py",
+    "build:models": "node tools/build_models.mjs"
   },
   "dependencies": {
     "@pixiv/three-vrm": "3.6.1",

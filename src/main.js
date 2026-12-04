@@ -10,7 +10,11 @@ try {
   const app = new App(container, registry);
   const sandbox = new Sandbox(app);
   app.start();
-  window.__ET = { ready: true, app, sandbox, registry };
+  window.__ET = { ready: true, app, sandbox, registry, models: null, modelError: null };
+  sandbox.ready.then((models) => (window.__ET.models = models)).catch((e) => {
+    console.error(e);
+    window.__ET.modelError = String(e);
+  });
 } catch (err) {
   console.error(err);
   const pre = document.createElement('pre');

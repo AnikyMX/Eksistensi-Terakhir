@@ -5,6 +5,7 @@ import { KeyBindings } from './input.js';
 import { threeConst } from './three-const.js';
 import { CameraRig } from './camera.js';
 import { LightingRig } from './lighting.js';
+import { CharacterSystem } from './characters.js';
 
 // Inti aplikasi: renderer, scene, loop waktu, dan daftar sistem generik (update(dt, t)).
 export class App {
@@ -36,6 +37,7 @@ export class App {
 
     this.cameraRig = this.addSystem(new CameraRig(this, registry.config('camera')));
     this.lighting = this.addSystem(new LightingRig(this, registry.config('lighting')));
+    this.characters = this.addSystem(new CharacterSystem(this, registry.config('character')));
 
     this.stage.onResize((w, h) => {
       this.renderer.setSize(w, h);

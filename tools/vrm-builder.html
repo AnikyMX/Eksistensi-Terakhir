@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pembangun Model VRM — Eksistensi Terakhir</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #1d2026; color: #e8ecf2; font: 13px system-ui, sans-serif; overflow: hidden; }
+      #panel { position: absolute; top: 8px; left: 8px; z-index: 2; background: rgba(0,0,0,.55); padding: 8px 10px; border-radius: 6px; max-width: 40%; }
+      #panel select, #panel button { font: inherit; margin: 2px 4px 2px 0; }
+      #log { white-space: pre-wrap; margin-top: 6px; font-size: 12px; }
+      canvas { display: block; }
+    </style>
+  </head>
+  <body>
+    <div id="panel">
+      <b>Pembangun Model VRM</b><br />
+      <select id="model"></select>
+      <button id="build">Bangun & pratinjau</button>
+      <button id="download">Unduh .vrm</button>
+      <div id="log"></div>
+    </div>
+    <script type="module" src="/src/charagen/builder-page.js"></script>
+  </body>
+</html>
